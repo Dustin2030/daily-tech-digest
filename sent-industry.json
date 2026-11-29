@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://apnews.com/article/16c39c487a23b53b73c5eabb7f0fd57a",
-    "title": "【沙特】联军称拦截射向利雅得及西部地区的导弹与无人机",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://talkingfingers.net/topics/models-compute/",
-    "title": "Thinking Machines 与 Hugging Face 发布 Inkling 2 Mini 开放权重模型",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://patchapalooza.com/cve/CVE-2026-99355",
-    "title": "微软发布 Azure Linux 3.0 带外内核安全更新",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "title": "消息应用正在成为可远程调用 AI Agent 的新入口",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://openai.com/index/combatting-adversarial-distillation/",
-    "title": "⚠️ OpenAI 披露对抗蒸馏防护升级",
-    "date": "2026-11-22"
-  },
-  {
     "url": "https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/",
     "title": "⚠️ Claude Code “不再询问”授权可能将密钥写入本地设置文件",
     "date": "2026-11-23"
@@ -173,5 +148,30 @@
     "url": "https://www.teapawt.net/beemtothemoon",
     "title": "Beem 在曼谷 Binance Blockchain Week 期间推出城市活动指南",
     "date": "2026-11-28"
+  },
+  {
+    "url": "https://github.com/QwenLM/qwen-code/releases",
+    "title": "⚠️ Qwen Code v0.29.0 增强托管任务恢复与工作区记忆",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://apnews.com/article/ea8437e0d7d1017838713ef11c984f82",
+    "title": "美国空军 Cloud One 入侵事件影响范围被进一步澄清",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "title": "Q-Dir 与 DesktopOK 官方下载和更新渠道被植入远控木马",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://apnews.com/article/7ea75dd0b1b54f2ec7242cb9b8fa6c1d",
+    "title": "英国就业与养老金部确认遭网络攻击，部分线上服务下线",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a",
+    "title": "【沙特】巴基斯坦将向沙特派兵强化防御",
+    "date": "2026-11-29"
   }
 ]
