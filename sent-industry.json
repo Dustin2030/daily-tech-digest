@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/",
-    "title": "⚠️ Claude Code “不再询问”授权可能将密钥写入本地设置文件",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.todayforai.com/en/items/art-f7f5ef4f-8ca",
-    "title": "⚠️ 模拟真实协作场景下，AI 编程 Agent 完整完成率不足一成",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://ca.marketscreener.com/news/europe-s-cloud-sovereignty-push-gains-ground-but-us-hyperscalers-remain-dominant-ce785ed3d08bf622",
-    "title": "欧洲云采购将主权、密钥控制与退出能力列入核心评估",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://statusstack.com/service/cloudflare/incidents/01a2050f-7326-7ddc-a61b-f9266feea924",
-    "title": "Cloudflare 曾出现单文件缓存清除延迟，现已恢复",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://spa.gov.sa/N2733912",
-    "title": "【沙特】沙特外交部谴责喀土穆无人机袭击联合国设施",
-    "date": "2026-11-23"
-  },
-  {
     "url": "https://openai.com/index/introducing-shirudo/",
     "title": "⚠️ OpenAI 与 Cisco 开源 Shirudo，为 Linux 提供“补丁前防护”",
     "date": "2026-11-24"
@@ -173,5 +148,25 @@
     "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a",
     "title": "【沙特】巴基斯坦将向沙特派兵强化防御",
     "date": "2026-11-29"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview?entry=september-30-2026",
+    "title": "⚠️ Claude Sonnet 4.5 在 Claude API 退役",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "title": "⚠️ OpenAI Evals 工作流进入迁移节点",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://www.vulncheck.com/advisories/react-native-pure-jwt-before-3.1.1-jwt-signature-verification-bypass-via-alg-none",
+    "title": "⚠️ React Native JWT 库披露签名校验绕过漏洞",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
+    "title": "【沙特】OPEC+ 重要成员未披露 2027 年产量目标",
+    "date": "2026-11-30"
   }
 ]
