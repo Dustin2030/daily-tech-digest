@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/introducing-shirudo/",
-    "title": "⚠️ OpenAI 与 Cisco 开源 Shirudo，为 Linux 提供“补丁前防护”",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
-    "title": "Amazon 收购 Decart 的 AI 优化技术，加码自研芯片推理效率",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://finance.eastmoney.com/a/202611243937855414.html",
-    "title": "⚠️ 智谱上线 GLM-5.4，采用 Loop 架构并计划开放 API 与权重",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://wabetainfo.com/whatsapp-introduces-view-once-text-messages-on-ios/",
-    "title": "WhatsApp 开始在 iOS 推出“阅后即焚”文本消息",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.arabnews.com/business/saudi-arabia-mandates-50-localization-in-17-financial-professions-3013685",
-    "title": "【沙特】17 类金融岗位将实施至少 50% 本地化比例",
-    "date": "2026-11-24"
-  },
-  {
     "url": "https://github.com/openai/openai-agents-python/releases",
     "title": "⚠️ OpenAI Agents Python 0.26.0 收紧 Codex 工具与沙箱安全边界",
     "date": "2026-11-25"
@@ -168,5 +143,30 @@
     "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
     "title": "【沙特】OPEC+ 重要成员未披露 2027 年产量目标",
     "date": "2026-11-30"
+  },
+  {
+    "url": "https://developer.android.com/registered-app-stores/overview",
+    "title": "⚠️ Android 注册应用商店机制今日上线",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://open.feishu.cn/changelog?lang=en-US",
+    "title": "⚠️ 飞书开放平台启动 LLM 字段扩展与 API 风控默认保护",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "⚠️ Claude Enterprise Analytics API 补充新 Projects 用量数据",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "title": "⚠️ Godfather Tech Android 恶意工具瞄准 182 家银行与加密支付平台",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
+    "title": "【沙特】公布 5100 亿里亚尔能源、工业与矿业合作协议",
+    "date": "2026-12-01"
   }
 ]
