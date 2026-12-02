@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://github.com/openai/openai-agents-python/releases",
-    "title": "⚠️ OpenAI Agents Python 0.26.0 收紧 Codex 工具与沙箱安全边界",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://ir.minimax.io/zh/news-events/new-releases",
-    "title": "MiniMax 发布 H3 Family 进展：生态累计 1,472 个模型、1.48 亿次下载",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf",
-    "title": "【国内 IT】小米发布 2026 年 Q3 业绩，AIoT 连接设备达 12.04 亿",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://maple.ai/blog/maple-ai-seed-round",
-    "title": "Maple 完成 530 万美元种子轮，主打“平台也不可见”的隐私 AI",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.mof.gov.sa/en/w/saudi-ministry-of-finance-announces-final-budget-statement-for-fy2027-with-expenditures-estimated-at-sar-1-392-billion-and-revenues-at-sar-1-202-billion",
-    "title": "【沙特】公布 2027 财年预算，继续以 Vision 2030 推动非油增长",
-    "date": "2026-11-25"
-  },
-  {
     "url": "https://docs.qwencloud.com/changelog/models",
     "title": "⚠️ Qwen4-Max-Preview 退役并自动迁移至正式版",
     "date": "2026-11-26"
@@ -168,5 +143,30 @@
     "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
     "title": "【沙特】公布 5100 亿里亚尔能源、工业与矿业合作协议",
     "date": "2026-12-01"
+  },
+  {
+    "url": "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+    "title": "⚠️ Android 17 QPR2 发布 2026 年 12 月安全补丁",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code-win32-arm64?activeTab=versions",
+    "title": "⚠️ Anthropic 发布 Claude Code 2.1.334",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Amazon 发布开权重智能体模型 Ergo",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "⚠️ Claude API 为生成内容加入水印与内容凭证",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2741073",
+    "title": "【沙特】沙特与卡塔尔签署防务合作协议",
+    "date": "2026-12-02"
   }
 ]
