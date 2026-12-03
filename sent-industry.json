@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://docs.qwencloud.com/changelog/models",
-    "title": "⚠️ Qwen4-Max-Preview 退役并自动迁移至正式版",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://www.dingtalk-global.com/news/activity/qwen-office-launches-glm-5-4-261125-u86e",
-    "title": "钉钉 Qwen Office 集成 GLM-5.4",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://blog.whatsapp.com/say-it-at-the-right-time-with-scheduled-messages",
-    "title": "WhatsApp 全球推出定时消息",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://technode.com/2026/11/25/huawei-connects-chinese-chip-design-tools-in-real-world-project/",
-    "title": "华为与行芯完成国产 EDA 工具链实战串联",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://www.ft.com/content/325b93d6-bc2e-4dd3-9941-cf4688aca11d",
-    "title": "沙特拟推迟未来矿产论坛",
-    "date": "2026-11-26"
-  },
-  {
     "url": "https://community.openai.com/t/codex-used-less-of-your-allowance-than-intended/1420514",
     "title": "⚠ OpenAI 修正 Codex GPT-6.2 使用额度记账",
     "date": "2026-11-27"
@@ -168,5 +143,45 @@
     "url": "https://www.spa.gov.sa/en/N2741073",
     "title": "【沙特】沙特与卡塔尔签署防务合作协议",
     "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.apkmirror.com/apk/beem-wallet/beem-digital-wallet/beem-digital-wallet-5-23-220223-release/",
+    "title": "Beem Digital Wallet 发布 5.23.2 版本",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://pypi.org/project/openai-codex/0.173.0/",
+    "title": "⚠️ Codex CLI 发布 0.173.0",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+    "title": "GitHub Actions 开始默认拦截高风险 pull_request_target 工作流",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-172/",
+    "title": "Drupal Core 两个 9.8 分漏洞已被在野利用",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://api3.cls.cn/share/subject/8880?os=CailianpressWeb&sv=830",
+    "title": "腾讯据报大范围推广混元 Hy4，外部模型额度降至 10%",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+    "title": "⚠️ Android 17 12 月版本开始推送",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://developer.android.com/training/wearables/versions/7-1",
+    "title": "⚠️ Wear OS 7.1 发布，升级至 API 37.2",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://spa.gov.sa/ar/w2741990",
+    "title": "【沙特】利雅得拦截巡航导弹后碎片坠落办公楼，4 人受伤",
+    "date": "2026-12-03"
   }
 ]
