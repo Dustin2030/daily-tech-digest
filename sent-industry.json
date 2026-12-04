@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://community.openai.com/t/codex-used-less-of-your-allowance-than-intended/1420514",
-    "title": "⚠ OpenAI 修正 Codex GPT-6.2 使用额度记账",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://status.openai.com/history",
-    "title": "⚠ Codex GitHub Review 与 PR Merge 曾出现异常，现已恢复",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/",
-    "title": "AI 攻击框架 ARTEX 已被多个攻击团伙用于入侵活动",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.cloudflarestatus.com/",
-    "title": "Cloudflare Dashboard 与 API 出现短时服务异常",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://apnews.com/article/6c17e4827e5aef3e69f78cdb01d597dc",
-    "title": "【沙特】沙特、土耳其和巴基斯坦将举行三边防务会谈",
-    "date": "2026-11-27"
-  },
-  {
     "url": "https://www.investing.com/news/stock-market-news/exclusivehackers-breach-us-air-force-flagship-cloud-one-computing-platform-5053314",
     "title": "美国空军 Cloud One 云平台遭入侵，迁移与更新受扰",
     "date": "2026-11-28"
@@ -183,5 +158,50 @@
     "url": "https://spa.gov.sa/ar/w2741990",
     "title": "【沙特】利雅得拦截巡航导弹后碎片坠落办公楼，4 人受伤",
     "date": "2026-12-03"
+  },
+  {
+    "url": "https://about.fb.com/news/page/15/?s=WhatsApp",
+    "title": "Messenger Kids 并入 Messenger，并新增家长控制",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes",
+    "title": "Slack 为 Marketplace 应用权限升级增加管理员通知",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/unity-gateway",
+    "title": "⚠️ Databricks Unity Gateway 可下发 Claude Code 与 Codex 原生配置 Beta",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+    "title": "⚠️ ChatGPT Work 与 Codex 上线 GPT-6.2 Astra、Sol 选择项",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.minimax.io/",
+    "title": "MiniMax 发布原生多模态旗舰 M4，API 已可用",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://huggingface.co/blog/qwen4",
+    "title": "阿里 Qwen4-35B-A3B 开放权重并提供 100 万 token 上下文",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+    "title": "GitHub 公测 SHA-256 Git 仓库",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/kubernetes/sig-release/blob/master/releases/release-1.38/README.md",
+    "title": "Kubernetes 1.38.0-rc.0 发布，GA 目标为 12 月 16 日",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173/",
+    "title": "⚠️ Linux 内核 NFS 服务曝 CVSS 9.8 未认证远程提权漏洞",
+    "date": "2026-12-04"
   }
 ]
