@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://www.investing.com/news/stock-market-news/exclusivehackers-breach-us-air-force-flagship-cloud-one-computing-platform-5053314",
-    "title": "美国空军 Cloud One 云平台遭入侵，迁移与更新受扰",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://www.streetinsider.com/Reuters/SAP%2Bflags%2Bsecurity%2Bincident%2C%2Bsays%2Bno%2Bevidence%2Bof%2Bunauthorized%2Baccess%2Bto%2Bcustomer%2Bdata/27404996.html",
-    "title": "SAP 确认开发基础设施发生安全事件",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://anewz.tv/ai-next/artificial-intelligence/27387/apple-and-openai-trade-accusations-of-stealing-secrets/news",
-    "title": "OpenAI 反诉苹果，争议扩大到 AI 硬件供应链与人才流动",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://www.meituan.com/news/NN261127296001055",
-    "title": "国内 IT：美团三季度营收同比增长 21.6%，研发投入继续上升",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://www.teapawt.net/beemtothemoon",
-    "title": "Beem 在曼谷 Binance Blockchain Week 期间推出城市活动指南",
-    "date": "2026-11-28"
-  },
-  {
     "url": "https://github.com/QwenLM/qwen-code/releases",
     "title": "⚠️ Qwen Code v0.29.0 增强托管任务恢复与工作区记忆",
     "date": "2026-11-29"
@@ -203,5 +178,45 @@
     "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173/",
     "title": "⚠️ Linux 内核 NFS 服务曝 CVSS 9.8 未认证远程提权漏洞",
     "date": "2026-12-04"
+  },
+  {
+    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+    "title": "WhatsApp 在欧洲开放第三方应用群聊互通",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/changelog?date=2026-10-15",
+    "title": "⚠️ Codex CLI 0.174.0 新增云端会话与项目环境记忆",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "title": "⚠️ Claude Code 2.1.337 扩展插件 Git 安装来源",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+    "title": "Claude Enterprise 为上传文件提供 Inference Hooks 检查（Beta）",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://newscrawler.org/en/e/tencent-suspends-employee-token-quota-pilot-apologizes/",
+    "title": "腾讯取消内部外部模型 Token 配额试点",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+    "title": "Android 18 Beta 1 发布，启动双周 Beta 节奏",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175/",
+    "title": "SolarWinds Serv-U 披露多项严重漏洞",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174/",
+    "title": "Juniper Session Smart Conductor 存在已被利用的命令注入漏洞",
+    "date": "2026-12-05"
   }
 ]
