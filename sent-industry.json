@@ -1,0 +1,222 @@
+[
+  {
+    "url": "https://github.com/QwenLM/qwen-code/releases",
+    "title": "⚠️ Qwen Code v0.29.0 增强托管任务恢复与工作区记忆",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://apnews.com/article/ea8437e0d7d1017838713ef11c984f82",
+    "title": "美国空军 Cloud One 入侵事件影响范围被进一步澄清",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "title": "Q-Dir 与 DesktopOK 官方下载和更新渠道被植入远控木马",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://apnews.com/article/7ea75dd0b1b54f2ec7242cb9b8fa6c1d",
+    "title": "英国就业与养老金部确认遭网络攻击，部分线上服务下线",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a",
+    "title": "【沙特】巴基斯坦将向沙特派兵强化防御",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview?entry=september-30-2026",
+    "title": "⚠️ Claude Sonnet 4.5 在 Claude API 退役",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "title": "⚠️ OpenAI Evals 工作流进入迁移节点",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://www.vulncheck.com/advisories/react-native-pure-jwt-before-3.1.1-jwt-signature-verification-bypass-via-alg-none",
+    "title": "⚠️ React Native JWT 库披露签名校验绕过漏洞",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
+    "title": "【沙特】OPEC+ 重要成员未披露 2027 年产量目标",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://developer.android.com/registered-app-stores/overview",
+    "title": "⚠️ Android 注册应用商店机制今日上线",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://open.feishu.cn/changelog?lang=en-US",
+    "title": "⚠️ 飞书开放平台启动 LLM 字段扩展与 API 风控默认保护",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "⚠️ Claude Enterprise Analytics API 补充新 Projects 用量数据",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "title": "⚠️ Godfather Tech Android 恶意工具瞄准 182 家银行与加密支付平台",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
+    "title": "【沙特】公布 5100 亿里亚尔能源、工业与矿业合作协议",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+    "title": "⚠️ Android 17 QPR2 发布 2026 年 12 月安全补丁",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code-win32-arm64?activeTab=versions",
+    "title": "⚠️ Anthropic 发布 Claude Code 2.1.334",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Amazon 发布开权重智能体模型 Ergo",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "⚠️ Claude API 为生成内容加入水印与内容凭证",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2741073",
+    "title": "【沙特】沙特与卡塔尔签署防务合作协议",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.apkmirror.com/apk/beem-wallet/beem-digital-wallet/beem-digital-wallet-5-23-220223-release/",
+    "title": "Beem Digital Wallet 发布 5.23.2 版本",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://pypi.org/project/openai-codex/0.173.0/",
+    "title": "⚠️ Codex CLI 发布 0.173.0",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+    "title": "GitHub Actions 开始默认拦截高风险 pull_request_target 工作流",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-172/",
+    "title": "Drupal Core 两个 9.8 分漏洞已被在野利用",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://api3.cls.cn/share/subject/8880?os=CailianpressWeb&sv=830",
+    "title": "腾讯据报大范围推广混元 Hy4，外部模型额度降至 10%",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+    "title": "⚠️ Android 17 12 月版本开始推送",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://developer.android.com/training/wearables/versions/7-1",
+    "title": "⚠️ Wear OS 7.1 发布，升级至 API 37.2",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://spa.gov.sa/ar/w2741990",
+    "title": "【沙特】利雅得拦截巡航导弹后碎片坠落办公楼，4 人受伤",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://about.fb.com/news/page/15/?s=WhatsApp",
+    "title": "Messenger Kids 并入 Messenger，并新增家长控制",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes",
+    "title": "Slack 为 Marketplace 应用权限升级增加管理员通知",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/unity-gateway",
+    "title": "⚠️ Databricks Unity Gateway 可下发 Claude Code 与 Codex 原生配置 Beta",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+    "title": "⚠️ ChatGPT Work 与 Codex 上线 GPT-6.2 Astra、Sol 选择项",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.minimax.io/",
+    "title": "MiniMax 发布原生多模态旗舰 M4，API 已可用",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://huggingface.co/blog/qwen4",
+    "title": "阿里 Qwen4-35B-A3B 开放权重并提供 100 万 token 上下文",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+    "title": "GitHub 公测 SHA-256 Git 仓库",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/kubernetes/sig-release/blob/master/releases/release-1.38/README.md",
+    "title": "Kubernetes 1.38.0-rc.0 发布，GA 目标为 12 月 16 日",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173/",
+    "title": "⚠️ Linux 内核 NFS 服务曝 CVSS 9.8 未认证远程提权漏洞",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+    "title": "WhatsApp 在欧洲开放第三方应用群聊互通",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/changelog?date=2026-10-15",
+    "title": "⚠️ Codex CLI 0.174.0 新增云端会话与项目环境记忆",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "title": "⚠️ Claude Code 2.1.337 扩展插件 Git 安装来源",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+    "title": "Claude Enterprise 为上传文件提供 Inference Hooks 检查（Beta）",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://newscrawler.org/en/e/tencent-suspends-employee-token-quota-pilot-apologizes/",
+    "title": "腾讯取消内部外部模型 Token 配额试点",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+    "title": "Android 18 Beta 1 发布，启动双周 Beta 节奏",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175/",
+    "title": "SolarWinds Serv-U 披露多项严重漏洞",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174/",
+    "title": "Juniper Session Smart Conductor 存在已被利用的命令注入漏洞",
+    "date": "2026-12-05"
+  }
+]
