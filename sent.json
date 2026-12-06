@@ -873,5 +873,35 @@
     "url": "https://medium.com/%40dosetrack.support/dosetrack-1-6-0-a-water-tracker-and-write-only-health-connect-sync-13a00aacc2c4",
     "title": "Health Connect 写入同步采用稳定记录 ID 与可重试差分",
     "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/tools/agents/android-cli/release-notes",
+    "title": "Android CLI 1.1 改用 android preview render 输出 Compose 预览",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://source.android.com/docs/security/bulletin/android-17-qpr2?hl=en",
+    "title": "Android 17 QPR2 的 2026-12-01 补丁级别覆盖该季度安全修复",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://kotlinlang.org/docs/multiplatform/whats-new-compose-113.html",
+    "title": "Compose Multiplatform 1.13.0 缩小 Web 与桌面分发体积",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/tryreclaim/sign-in-with-google-from-an-android-launcher-a-trampoline-in-its-own-task-a-two-part-nonce-and-a-2fcd",
+    "title": "Launcher 内的 Google 登录应隔离到独立 task",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/witspanstudios/i-built-an-android-notification-history-app-the-hardest-part-was-knowing-what-not-to-claim-1mh9",
+    "title": "通知历史产品要把可见记录与完整事实分开表述",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/ishank-dev/google-artemis-hands-on-letting-ai-coding-agents-control-an-android-emulator-over-mcp-6dh",
+    "title": "ARTEMIS 的 agent 自动化应把基准成绩与真实设备验证分开",
+    "date": "2026-12-06"
   }
 ]
