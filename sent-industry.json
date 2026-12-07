@@ -1,25 +1,5 @@
 [
   {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview?entry=september-30-2026",
-    "title": "⚠️ Claude Sonnet 4.5 在 Claude API 退役",
-    "date": "2026-11-30"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/deprecations",
-    "title": "⚠️ OpenAI Evals 工作流进入迁移节点",
-    "date": "2026-11-30"
-  },
-  {
-    "url": "https://www.vulncheck.com/advisories/react-native-pure-jwt-before-3.1.1-jwt-signature-verification-bypass-via-alg-none",
-    "title": "⚠️ React Native JWT 库披露签名校验绕过漏洞",
-    "date": "2026-11-30"
-  },
-  {
-    "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
-    "title": "【沙特】OPEC+ 重要成员未披露 2027 年产量目标",
-    "date": "2026-11-30"
-  },
-  {
     "url": "https://developer.android.com/registered-app-stores/overview",
     "title": "⚠️ Android 注册应用商店机制今日上线",
     "date": "2026-12-01"
@@ -213,5 +193,30 @@
     "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
     "title": "【沙特】沙特与胡塞武装报告边境互相打击",
     "date": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8",
+    "title": "⚠️ LiteLLM Enterprise 代理曝未认证密钥泄露漏洞",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p",
+    "title": "⚠️ Obot MCP 网关修复授权绕过",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/advisories/GHSA-385w-h9pq-mg7q",
+    "title": "⚠️ pnpm 12 的全局虚拟存储路径穿越漏洞公布",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://www.jiemian.com/article/15414649.html",
+    "title": "小米宣布 12 月 10 日发布小米 18 旗舰系列",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da",
+    "title": "国际局势：也门胡塞武装无人机击中利雅得费萨利亚塔",
+    "date": "2026-12-07"
   }
 ]
