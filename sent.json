@@ -903,5 +903,35 @@
     "url": "https://dev.to/ishank-dev/google-artemis-hands-on-letting-ai-coding-agents-control-an-android-emulator-over-mcp-6dh",
     "title": "ARTEMIS 的 agent 自动化应把基准成绩与真实设备验证分开",
     "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/nathanguigui/google-play-requires-android-16-api-36-what-to-do-if-your-app-is-blocked-2aj3",
+    "title": "Google Play 的 target API 36 要求已影响新版本提交",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/nathanguigui/android-17-large-screens-and-foldables-what-google-play-will-require-from-your-app-in-2027-3iig",
+    "title": "2027 年 Android 大屏与折叠屏合规将前置到发布计划",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/yonto/one-kotlin-core-for-android-the-iphone-the-mac-and-the-apple-tv-4o6i",
+    "title": "KMP 应把共享核心与平台 UI 边界明确分层",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/assistapp/typo-tolerant-search-on-android-without-a-search-engine-character-trigrams-in-kotlin-3io5",
+    "title": "本地模糊搜索可用 Kotlin 三元字符组加缓存实现",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/team-spotube/how-group-jam-keeps-everyone-in-sync-without-streaming-a-single-byte-of-audio-56ig",
+    "title": "跨端同步播放用共享时钟与锚点，不转发音频",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/haseebthedev0/architecting-reliable-geofencing-for-sound-profiles-without-draining-the-battery-2neo",
+    "title": "地理围栏的可靠性与省电需要共同设计",
+    "date": "2026-12-07"
   }
 ]
