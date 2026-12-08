@@ -933,5 +933,40 @@
     "url": "https://dev.to/haseebthedev0/architecting-reliable-geofencing-for-sound-profiles-without-draining-the-battery-2neo",
     "title": "地理围栏的可靠性与省电需要共同设计",
     "date": "2026-12-07"
+  },
+  {
+    "url": "https://developer.android.com/latest-updates/",
+    "title": "Android Studio Rabbit 3 2026.2.3 已列入稳定通道",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://developer.android.com/build/releases/agp-9-5-0-release-notes?hl=en",
+    "title": "AGP 9.5 的升级基线是 Gradle 9.6、JDK 17 与 API 37",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/dhruv_parkash_481aee6275d/building-nebula-music-liquid-glass-ui-synced-lyrics-and-offline-dsp-automix-in-jetpack-compose-1kla",
+    "title": "Nebula Music 用渲染阶段 AGSL 更新避免逐帧重组",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/cipherxdev/locian-v110-100-offline-open-source-llm-app-for-android-lnh",
+    "title": "Locian 1.1.0 把端侧 LLM 的内存与性能指标暴露给用户",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/duong_vu_849ad2e23c665cff/android-room-migration-relations-and-tests-3a73",
+    "title": "Room 迁移应提交 schema JSON 并测试旧库升级路径",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/nesimrazon/from-blender-renders-to-compose-sprite-atlas-and-layers-cad",
+    "title": "Compose 游戏资源应由可再生产的图集管线管理",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/devanshu_patil/i-added-group-expense-splitting-to-a-solo-finance-app-heres-the-entire-room-schema-1l5i",
+    "title": "复杂 Room 账本迁移要先建模关系与结算不变量",
+    "date": "2026-12-08"
   }
 ]
