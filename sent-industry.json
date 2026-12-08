@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://developer.android.com/registered-app-stores/overview",
-    "title": "⚠️ Android 注册应用商店机制今日上线",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://open.feishu.cn/changelog?lang=en-US",
-    "title": "⚠️ 飞书开放平台启动 LLM 字段扩展与 API 风控默认保护",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "⚠️ Claude Enterprise Analytics API 补充新 Projects 用量数据",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "title": "⚠️ Godfather Tech Android 恶意工具瞄准 182 家银行与加密支付平台",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
-    "title": "【沙特】公布 5100 亿里亚尔能源、工业与矿业合作协议",
-    "date": "2026-12-01"
-  },
-  {
     "url": "https://source.android.com/docs/security/bulletin/android-17-qpr2",
     "title": "⚠️ Android 17 QPR2 发布 2026 年 12 月安全补丁",
     "date": "2026-12-02"
@@ -218,5 +193,30 @@
     "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da",
     "title": "国际局势：也门胡塞武装无人机击中利雅得费萨利亚塔",
     "date": "2026-12-07"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "title": "⚠️ OpenAI、微软、英伟达与 Notion 发起智能体上下文互通倡议",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://docs.bailian.console.aliyun.com/en/model-studio/newly-released-models",
+    "title": "⚠️ Qwen3.8-Omni-Flash 上线全球多模态部署",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://cloud.tencent.com/announce/detail/2611",
+    "title": "腾讯云调整混元 3D 3.6 与 Texture 的分档计费",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-5qxq-cgm8-6j7r",
+    "title": "⚠️ node-tar 两项高危拒绝服务漏洞公开，8.0.0 已修复",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2745809",
+    "title": "区域动态：沙特称拦截一枚指向利雅得的弹道导弹",
+    "date": "2026-12-08"
   }
 ]
