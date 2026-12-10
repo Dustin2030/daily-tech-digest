@@ -993,5 +993,30 @@
     "url": "https://github.com/Kotlin/kotlinx.serialization/blob/master/CHANGELOG.md",
     "title": "kotlinx.serialization 1.13.0 回滚异常包装破坏性变更",
     "date": "2026-12-09"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+    "title": "Android Studio Rabbit 3 已可将 Views 迁移到 Compose",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+    "title": "Android 官方发布大型项目的构建治理指南",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://kotlinlang.org/docs/multiplatform/compose-multiplatform-resources-usage.html",
+    "title": "Compose Multiplatform 资源文档补充跨端加载与导入边界",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+    "title": "ProfilingManager 案例给出线上 ANR 与内存定位的采样护栏",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
+    "title": "Google AI Studio 的 Android 全栈生成能力进入实用链路",
+    "date": "2026-12-10"
   }
 ]
