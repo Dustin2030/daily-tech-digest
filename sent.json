@@ -1018,5 +1018,20 @@
     "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
     "title": "Google AI Studio 的 Android 全栈生成能力进入实用链路",
     "date": "2026-12-10"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
+    "title": "Android XR 推出智能眼镜音频体验的完整开发路径",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://dev.to/brewkits/agp-9-kotlin-multiplatform-gradlew-test-quietly-runs-about-1-of-your-tests-59p0",
+    "title": "AGP 9 的 KMP 迁移可能让根目录 test 漏跑绝大多数测试",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://dev.to/brewkits/your-ci-gate-has-never-failed-thats-the-problem-33jl",
+    "title": "把“让门禁失败一次”纳入 CI 验收",
+    "date": "2026-12-11"
   }
 ]
