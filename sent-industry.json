@@ -1,50 +1,5 @@
 [
   {
-    "url": "https://about.fb.com/news/page/15/?s=WhatsApp",
-    "title": "Messenger Kids 并入 Messenger，并新增家长控制",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes",
-    "title": "Slack 为 Marketplace 应用权限升级增加管理员通知",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/unity-gateway",
-    "title": "⚠️ Databricks Unity Gateway 可下发 Claude Code 与 Codex 原生配置 Beta",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
-    "title": "⚠️ ChatGPT Work 与 Codex 上线 GPT-6.2 Astra、Sol 选择项",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.minimax.io/",
-    "title": "MiniMax 发布原生多模态旗舰 M4，API 已可用",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://huggingface.co/blog/qwen4",
-    "title": "阿里 Qwen4-35B-A3B 开放权重并提供 100 万 token 上下文",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-    "title": "GitHub 公测 SHA-256 Git 仓库",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://github.com/kubernetes/sig-release/blob/master/releases/release-1.38/README.md",
-    "title": "Kubernetes 1.38.0-rc.0 发布，GA 目标为 12 月 16 日",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173/",
-    "title": "⚠️ Linux 内核 NFS 服务曝 CVSS 9.8 未认证远程提权漏洞",
-    "date": "2026-12-04"
-  },
-  {
     "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
     "title": "WhatsApp 在欧洲开放第三方应用群聊互通",
     "date": "2026-12-05"
@@ -213,5 +168,40 @@
     "url": "https://www.jenkins.io/security/advisory/2026-12-09/",
     "title": "⚠️ Jenkins 修复 Git client 高危命令注入等多项插件漏洞",
     "date": "2026-12-10"
+  },
+  {
+    "url": "https://www.business-standard.com/technology/tech-news/dot-drops-mandatory-jan-1-deadline-for-sim-binding-norms-for-ott-platforms-126121001488_1.html",
+    "title": "印度放宽 WhatsApp、Telegram、Signal 的 SIM 绑定过渡要求",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "title": "⚠️ Claude Duet 结束研究预览并扩大开放",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "title": "⚠️ Claude Code 2.1.345 发布工作流恢复与企业登录改进",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-code-code-mode",
+    "title": "⚠️ Claude Code 的 Code Mode 扩展至 Bedrock、Google Cloud 与 Microsoft Foundry",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/api/go/beta/organization/apps/project_tag_keys/list",
+    "title": "⚠️ Claude Enterprise Admin API 开放项目标签管理 Beta",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://source.android.com/docs/security/bulletin/googlebook/2026/2026-12-01",
+    "title": "⚠️ Googlebook OS 发布 12 月安全公告",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://apnews.com/article/dc815e9bf1d8f3872d8c4c37b4b868a1",
+    "title": "区域动态：沙特王储将缺席 G20 峰会",
+    "date": "2026-12-11"
   }
 ]
