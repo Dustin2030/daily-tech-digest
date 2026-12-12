@@ -1,0 +1,207 @@
+[
+  {
+    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+    "title": "WhatsApp 在欧洲开放第三方应用群聊互通",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/changelog?date=2026-10-15",
+    "title": "⚠️ Codex CLI 0.174.0 新增云端会话与项目环境记忆",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "title": "⚠️ Claude Code 2.1.337 扩展插件 Git 安装来源",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+    "title": "Claude Enterprise 为上传文件提供 Inference Hooks 检查（Beta）",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://newscrawler.org/en/e/tencent-suspends-employee-token-quota-pilot-apologizes/",
+    "title": "腾讯取消内部外部模型 Token 配额试点",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+    "title": "Android 18 Beta 1 发布，启动双周 Beta 节奏",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175/",
+    "title": "SolarWinds Serv-U 披露多项严重漏洞",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174/",
+    "title": "Juniper Session Smart Conductor 存在已被利用的命令注入漏洞",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://gramnews.org/telegram/updates",
+    "title": "Telegram Android Beta 预览隐藏频道与“为你”信息流控制",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "title": "⚠️ OpenAI 与 Anthropic 联合披露部分互联网密码学弱点",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://ir.minimax.io/zh/news-events/new-releases",
+    "title": "MiniMax 发布金融智能体评测 Finance Last Exam v1.0",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+    "title": "【沙特】沙特与胡塞武装报告边境互相打击",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8",
+    "title": "⚠️ LiteLLM Enterprise 代理曝未认证密钥泄露漏洞",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p",
+    "title": "⚠️ Obot MCP 网关修复授权绕过",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/advisories/GHSA-385w-h9pq-mg7q",
+    "title": "⚠️ pnpm 12 的全局虚拟存储路径穿越漏洞公布",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://www.jiemian.com/article/15414649.html",
+    "title": "小米宣布 12 月 10 日发布小米 18 旗舰系列",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da",
+    "title": "国际局势：也门胡塞武装无人机击中利雅得费萨利亚塔",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "title": "⚠️ OpenAI、微软、英伟达与 Notion 发起智能体上下文互通倡议",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://docs.bailian.console.aliyun.com/en/model-studio/newly-released-models",
+    "title": "⚠️ Qwen3.8-Omni-Flash 上线全球多模态部署",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://cloud.tencent.com/announce/detail/2611",
+    "title": "腾讯云调整混元 3D 3.6 与 Texture 的分档计费",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-5qxq-cgm8-6j7r",
+    "title": "⚠️ node-tar 两项高危拒绝服务漏洞公开，8.0.0 已修复",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2745809",
+    "title": "区域动态：沙特称拦截一枚指向利雅得的弹道导弹",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "⚠️ Claude Platform 推出 Terraform Provider Beta 与集中式管理",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+    "title": "⚠️ Claude Code 2.1.339 发布",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://docs.bailian.console.aliyun.com/en/model-studio/newly-released-models",
+    "title": "阿里云百炼上线 HappyWan 视频生成模型",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.woshipm.com/news?auction_no_set=147109",
+    "title": "字节跳动据报调整组织架构，梁汝波兼任大模型部门负责人",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.justoglobal.com/news",
+    "title": "WhatsApp、Telegram 与 Signal 面临印度 SIM 绑定合规期限",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
+    "title": "⚠️ Claude Managed Agents 增加工具权限策略",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+    "title": "⚠️ Claude Code 2.1.341 增加网关与自托管能力",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api",
+    "title": "⚠️ Claude Console / Enterprise 可通过 Admin API 管理 IP 白名单",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://claude.com/changelog/explore-is-now-in-beta",
+    "title": "Claude Team / Enterprise 上线 Explore Beta",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/signalapp/Signal-Android/commits",
+    "title": "Signal Android 准备发布 8.38.3",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://docs.gitlab.com/releases/19/gitlab-19-5-released/",
+    "title": "⚠️ GitLab 发布 19.6.3、19.5.10 与 19.4.12 安全补丁",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/",
+    "title": "⚠️ Jenkins 修复 Git client 高危命令注入等多项插件漏洞",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://www.business-standard.com/technology/tech-news/dot-drops-mandatory-jan-1-deadline-for-sim-binding-norms-for-ott-platforms-126121001488_1.html",
+    "title": "印度放宽 WhatsApp、Telegram、Signal 的 SIM 绑定过渡要求",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "title": "⚠️ Claude Duet 结束研究预览并扩大开放",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "title": "⚠️ Claude Code 2.1.345 发布工作流恢复与企业登录改进",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-code-code-mode",
+    "title": "⚠️ Claude Code 的 Code Mode 扩展至 Bedrock、Google Cloud 与 Microsoft Foundry",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/api/go/beta/organization/apps/project_tag_keys/list",
+    "title": "⚠️ Claude Enterprise Admin API 开放项目标签管理 Beta",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://source.android.com/docs/security/bulletin/googlebook/2026/2026-12-01",
+    "title": "⚠️ Googlebook OS 发布 12 月安全公告",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://apnews.com/article/dc815e9bf1d8f3872d8c4c37b4b868a1",
+    "title": "区域动态：沙特王储将缺席 G20 峰会",
+    "date": "2026-12-11"
+  }
+]

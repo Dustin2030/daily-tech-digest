@@ -1,0 +1,832 @@
+[
+  {
+    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/why-your-compose-tests-started-failing-the-v2-test-dispatcher-explained-3d0o",
+    "title": "Compose UI 测试的 v2 Dispatcher：迁移后为何断言时序变化",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/the-launcher-that-outlives-your-ui-field-notes-on-rememberlauncherforactivityresult-18lo",
+    "title": "rememberLauncherForActivityResult：别让系统结果与 Compose 状态脱节",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/pixels-are-not-free-right-size-share-and-release-bitmaps-before-android-does-it-for-you-n4p",
+    "title": "Bitmap 内存实战：按显示尺寸解码，而不是按文件体积判断",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/six-builders-one-mental-model-choosing-the-right-kotlin-coroutine-builder-in-a-production-2cig",
+    "title": "Kotlin 协程 Builder 的生产选择：用失败传播和返回值做决策",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/when-the-window-lies-compose-apps-that-survive-resizing-folding-and-docking-i25",
+    "title": "Compose 自适应界面：以 Window 为输入，并为重建与折叠做测试",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.2.2",
+    "title": "Android Studio Rabbit 2 2026.2.2 Patch 1 与 AGP 9.5.1 已发布",
+    "date": "2026-11-13"
+  },
+  {
+    "url": "https://dev.to/software_mvp-factory/wiring-grpc-web-to-a-kotlin-multiplatform-backend-2619",
+    "title": "KMP 对接 gRPC-Web：把传输差异收敛到 expect/actual 边界",
+    "date": "2026-11-13"
+  },
+  {
+    "url": "https://dev.to/tryreclaim/tasks-on-an-android-home-screen-store-the-day-not-the-instant-and-dont-trust-delay-to-find-56nf",
+    "title": "Android 日期状态：用 LocalDate/epochDay，而不是“午夜时间戳”",
+    "date": "2026-11-13"
+  },
+  {
+    "url": "https://dev.to/linkbruno/7-tools-for-testing-ios-universal-links-and-android-app-links-before-your-users-find-the-bugs-k29",
+    "title": "Android App Links 发布前的验证清单",
+    "date": "2026-11-13"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler",
+    "title": "Compose Compiler Gradle Plugin：配置与迁移要点",
+    "date": "2026-11-13"
+  },
+  {
+    "url": "https://dev.to/vidur_saini/how-to-add-customer-support-chat-to-an-android-app-kotlin-2026-4hih",
+    "title": "Compose 接入应用内客服：把会话入口、身份与通知链路一起设计",
+    "date": "2026-11-14"
+  },
+  {
+    "url": "https://dev.to/nesimrazon/game-feel-in-jetpack-compose-without-a-game-engine-4o70",
+    "title": "无游戏引擎的 Compose 游戏反馈：把逐帧更新限制在 Canvas 绘制层",
+    "date": "2026-11-14"
+  },
+  {
+    "url": "https://dev.to/ashwar_sadh_f7abe6f82c8e9/which-file-is-this-thumbnail-matching-an-on-screen-photo-to-its-file-with-a-64-bit-difference-1cjn",
+    "title": "Android 图片匹配：用 64 位差异哈希替代不可靠的时间戳猜测",
+    "date": "2026-11-14"
+  },
+  {
+    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/below-the-waterline-running-compose-state-where-there-is-no-screen-46pg",
+    "title": "Compose State 走出 UI：评估 AppState 时先划清生命周期与进程边界",
+    "date": "2026-11-14"
+  },
+  {
+    "url": "https://developer.android.google.cn/blog/posts/open-source-google-sign-in-unity",
+    "title": "Unity 的开源 Google 登录插件：以 Credential Manager 替换旧式 Android 桥接",
+    "date": "2026-11-14"
+  },
+  {
+    "url": "https://dev.to/starebrain/building-an-ai-agent-for-android-part-24-accessibilityservice-reading-the-screen-and-h9h",
+    "title": "Android Agent 实战：AccessibilityService 的读屏与操作边界",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://dev.to/thekillsquad007/running-qwen-3-on-a-five-year-old-android-phone-with-litert-lm-what-i-measured-3mo4",
+    "title": "LiteRT-LM 跑 Qwen3：低端 Android 设备的 GPU 优先与崩溃回退",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://dev.to/ujjaval_saini/how-i-built-reel-counter-engineering-an-accessibility-driven-short-form-video-tracker-blocker-in-android-kotlin-jetpack-compose-2d7j",
+    "title": "无障碍驱动的短视频使用统计：用签名差分避免重复计数",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://blog.jetbrains.com/kotlin/2026/10/start-your-next-kmp-app-with-kotlin-toolchain-0-13/",
+    "title": "Kotlin Toolchain 0.13：新 KMP 项目的统一 CLI 与原生缓存能力",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://developer.android.com/studio/releases",
+    "title": "Android Studio Rabbit 2：ACP Agent、LeakCanary 与 XR 调试能力",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/compose-navigation-type-safety/",
+    "title": "用类型安全导航替代字符串路由",
+    "date": "2026-11-16"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/kmp-publishing-is-a-contract/",
+    "title": "KMP 库发布的 target 列表也是兼容性承诺",
+    "date": "2026-11-16"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/stability-and-strong-skipping-part-2/",
+    "title": "Compose 强跳过改变了优化重点",
+    "date": "2026-11-16"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/stability-and-strong-skipping-part-1/",
+    "title": "Compose 稳定性应先读编译器报告",
+    "date": "2026-11-16"
+  },
+  {
+    "url": "https://developer.android.com/kotlin/multiplatform/viewmodel",
+    "title": "KMP 共享 ViewModel 的依赖与 Swift 导出边界",
+    "date": "2026-11-16"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/baseline-profiles/",
+    "title": "Baseline Profile 解决的是首装/首跑性能，不是重组问题",
+    "date": "2026-11-17"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/compose-focus-and-keyboard/",
+    "title": "键盘遮挡输入框要按 Window→Insets→滚动→焦点排查",
+    "date": "2026-11-17"
+  },
+  {
+    "url": "https://developer.android.com/kotlin/multiplatform",
+    "title": "Jetpack KMP 支持矩阵明确 Android 与 iOS 的兼容性级别",
+    "date": "2026-11-17"
+  },
+  {
+    "url": "https://medium.com/@kmpbits/pit-board-reading-accessibility-in-compose-multiplatform-kmp-bits-4be2c9bffe4c",
+    "title": "Compose Multiplatform 无障碍需要同时验证 TalkBack 与 VoiceOver",
+    "date": "2026-11-17"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/smileid-camerax-android-identity-verification",
+    "title": "CameraX 大规模机型适配的工程经验",
+    "date": "2026-11-17"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/deferred-reads/",
+    "title": "高频状态应延迟读取到 layout 或 draw 阶段",
+    "date": "2026-11-18"
+  },
+  {
+    "url": "https://www.revenuecat.com/blog/engineering/android-paywall-improve",
+    "title": "Compose 的跳过重组不代表没有计算成本",
+    "date": "2026-11-18"
+  },
+  {
+    "url": "https://www.grokkingandroid.com/a-rough-first-sketch-of-the-compose-runtime/",
+    "title": "读懂 Compose Runtime 的关键对象，才能解释重组链路",
+    "date": "2026-11-18"
+  },
+  {
+    "url": "https://ardakazanci.com/posts/building-reliable-text-editing-in-compose/",
+    "title": "Compose 文本编辑应以 TextFieldState 与缓冲区事务组织",
+    "date": "2026-11-18"
+  },
+  {
+    "url": "https://ardakazanci.com/posts/type-safe-deep-links-jetpack-navigation-3/",
+    "title": "Navigation 3 的类型安全深链应把 URI 当作外部契约",
+    "date": "2026-11-18"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release",
+    "title": "Jetpack Compose 1.13 正式发布",
+    "date": "2026-11-19"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+    "title": "Google Play 将对自适应应用引入硬性质量门槛",
+    "date": "2026-11-19"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
+    "title": "Google Play 发布折叠屏/大屏游戏质量要求路线图",
+    "date": "2026-11-19"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/webkit",
+    "title": "AndroidX WebKit 1.18.0 稳定版发布",
+    "date": "2026-11-19"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/measuring-with-the-tools/",
+    "title": "Compose 性能诊断应让工具各司其职",
+    "date": "2026-11-19"
+  },
+  {
+    "url": "https://india.droidcon.com/droidcon-agenda",
+    "title": "droidcon India 2026 今日开幕：Compose 与 Android 图形议题集中亮相",
+    "date": "2026-11-20"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions",
+    "title": "AppFunctions 1.0.0 转为稳定版",
+    "date": "2026-11-20"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/camera",
+    "title": "CameraX 1.7.0 稳定版发布",
+    "date": "2026-11-20"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/navigation3",
+    "title": "Navigation3 1.2.2 修复打断返回时的共享条目渲染",
+    "date": "2026-11-20"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle",
+    "title": "Lifecycle 2.11.1 修正 currentStateFlow 的实例语义",
+    "date": "2026-11-20"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/core",
+    "title": "Core 与 Core-KTX 1.19.1 稳定更新",
+    "date": "2026-11-20"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/testing-apis/",
+    "title": "Compose 测试：先决定测试层级，再写 finder/action/assertion",
+    "date": "2026-11-21"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/semantics-tree-testing/",
+    "title": "Compose UI 测试应优先查询语义树，而非滥用 testTag",
+    "date": "2026-11-21"
+  },
+  {
+    "url": "https://proandroiddev.com/android-ui-thread-vs-renderthread-3f54bb74340f",
+    "title": "排查 Android 卡顿要区分 UI Thread、RenderThread 与 GPU",
+    "date": "2026-11-21"
+  },
+  {
+    "url": "https://proandroiddev.com/migrating-a-real-android-app-to-kotlin-multiplatform-4-4-shipping-webassembly-to-productio-e863738a8151",
+    "title": "KMP 迁移终章：Wasm 可运行不等于可上线",
+    "date": "2026-11-21"
+  },
+  {
+    "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-toolchain-0-14-agentic-development-and-ios-publishing/",
+    "title": "Kotlin Toolchain 0.14：TestFlight 发布与 Android desugaring 进一步收敛",
+    "date": "2026-11-21"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/synchronisation/",
+    "title": "Compose 测试的 flaky 根因：不可空闲的动画与框架看不见的异步工作",
+    "date": "2026-11-22"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/android-developer-verification-2027",
+    "title": "Android 开发者验证将于 2027 年扩展至更多应用分发渠道",
+    "date": "2026-11-22"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
+    "title": "库作者应收紧 consumer keep rules，给下游 App 留出 R8 优化空间",
+    "date": "2026-11-22"
+  },
+  {
+    "url": "https://medium.com/%40mirzemehdi/koko-kmp-starter-kit-part-4-monetization-and-growth-f0030fe32f5a",
+    "title": "KMP Starter Kit 把订阅、埋点、开关和通知纳入同一跨端骨架",
+    "date": "2026-11-22"
+  },
+  {
+    "url": "https://proandroiddev.com/kmp-networking-native-viewmodels-cf6fb357b012",
+    "title": "KMP 网络层可共享，但 Android 与 iOS 的 ViewModel 不必强行统一",
+    "date": "2026-11-22"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/common-testing-patterns/",
+    "title": "Compose 测试套件应按失败类型分层，而不是堆“能渲染”断言",
+    "date": "2026-11-23"
+  },
+  {
+    "url": "https://developer.android.com/topic/libraries/architecture/appstate/state-beyond-ui",
+    "title": "Jetpack AppState：把 Compose State 延伸到 ViewModel、服务与仓库",
+    "date": "2026-11-23"
+  },
+  {
+    "url": "https://juejin.cn/post/7708975511029432371",
+    "title": "MVI 的重点是让非法屏幕状态在类型层面不可表达",
+    "date": "2026-11-23"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/build-android-xr-devices-tools",
+    "title": "Android XR 核心 Jetpack 库与模拟器已具备稳定生产基线",
+    "date": "2026-11-23"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/build-it-your-way-a-next-era-of-android-development",
+    "title": "Android 的 Agent 接入正在从 IDE 选择扩展到应用服务连接",
+    "date": "2026-11-23"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/compose-in-views/",
+    "title": "在 RecyclerView 中嵌 ComposeView，关键是选对销毁边界",
+    "date": "2026-11-24"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/android-dev-summit-26-developer-tools-performance",
+    "title": "Android 开发工具开始把性能诊断延伸到 Agent 与命令行工作流",
+    "date": "2026-11-24"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/smileid-camerax-android-identity-verification",
+    "title": "CameraX 大规模适配经验：用 ResolutionSelector 与 ImageAnalysis 控制清晰度和内存",
+    "date": "2026-11-24"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/beyond-the-app-google-play-buyer-reach",
+    "title": "Google Play 正在扩展应用外商品触点，需补齐账号关联与权益校验",
+    "date": "2026-11-24"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/android-intelligence-system-in-app-agents-ads",
+    "title": "构建智能 Android 应用时，应按本地敏感能力与跨端触达选择 MCP 形态",
+    "date": "2026-11-24"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/views-in-compose/",
+    "title": "AndroidView 的 factory / update 职责边界",
+    "date": "2026-11-25"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3",
+    "title": "Compose Material 3 1.5.0 稳定发布",
+    "date": "2026-11-25"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/mediarouter",
+    "title": "MediaRouter 1.9.0 稳定版提升路由与投放控制",
+    "date": "2026-11-25"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/wear-compose",
+    "title": "Wear Compose 1.7.2 修复单手势重复提示",
+    "date": "2026-11-25"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/compose-roadmap",
+    "title": "Jetpack Compose 路线图更新：聚焦 Material 3 与自适应导航",
+    "date": "2026-11-25"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/recyclerview-to-lazycolumn/",
+    "title": "RecyclerView 迁移到 LazyColumn：保留 identity，不搬运旧结构",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/scroll-phases-and-nested-scroll/",
+    "title": "嵌套滚动的关键在四个消费阶段",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://developer.android.com/kotlin/multiplatform/plugin",
+    "title": "Android-KMP Library 插件的迁移边界",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://blog.jetbrains.com/kotlin/2026/10/discontinuing-swift-language-ide-support-in-the-kotlin-multiplatform-plugin/",
+    "title": "KMP 插件将停止 Swift 文件 IDE 支持",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://developer.android.com/kotlin/multiplatform/",
+    "title": "KMP 工具链：用模块向导与预检降低首次接入成本",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/navigation-migration/",
+    "title": "增量迁移导航：两个系统必须共享同一回退栈",
+    "date": "2026-11-27"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/multi-touch/",
+    "title": "多指变换要以手势质心为缩放锚点",
+    "date": "2026-11-27"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/tap-and-press/",
+    "title": "可点击组件不应退化为纯手势探测",
+    "date": "2026-11-27"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/drag-swipe-fling/",
+    "title": "Swipe-to-dismiss 应建模为带锚点的状态机",
+    "date": "2026-11-27"
+  },
+  {
+    "url": "https://kotlinlang.org/docs/multiplatform/faq.html",
+    "title": "既有 Compose 应用迁到 KMP 应拆分 UI 与业务逻辑",
+    "date": "2026-11-27"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/previews/",
+    "title": "Preview 依赖 ViewModel，往往是组件边界设计信号",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/drag-and-drop/",
+    "title": "跨应用拖放与列表排序是两类不同问题",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/compose-animation-is-state/",
+    "title": "animate*AsState 的重启动因在组合生命周期",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/tooling/previews",
+    "title": "官方 Preview 指南明确：不要向下传递 ViewModel",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/state-hoisting",
+    "title": "State hoisting 的边界：最低共同祖先与最高写入层级",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/layout-inspector-and-recomposition-counts/",
+    "title": "Layout Inspector 的重组计数要结合树结构解读",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/tooling/debug",
+    "title": "官方调试指南：重组与跳过计数需要满足运行条件",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/performance",
+    "title": "Compose 性能优化先校准构建与度量环境",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/performance/stability/diagnose",
+    "title": "“被跳过”不等于没有成本：稳定性诊断需看 equals 开销",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/performance/tooling",
+    "title": "性能工具应先缩小范围，再进行优化",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/lint-and-editor-actions/",
+    "title": "把 Compose 约定变成自动检查，而非代码评审口头规则",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://kotlinlang.org/state-of-kotlin-2026/",
+    "title": "State of Kotlin 2026：KMP 正从试验走向战略平台",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://developer.android.com/studio/write/lint",
+    "title": "自定义 Android Lint：让架构与 API 约束可执行",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://developer.android.com/studio/write/lint-custom-rules",
+    "title": "Lint 规则应作为库的开发契约随产物分发",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://developer.android.com/kotlin/multiplatform/",
+    "title": "Compose 与 KMP 的共享策略仍应由平台边界决定",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/edge-to-edge-part-1/",
+    "title": "Android 15 目标版本下，edge-to-edge 已成为默认约束",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://developer.android.com/registered-app-stores/overview",
+    "title": "Registered App Store 能力自 12 月 1 日扩展到 Android 17 QPR2",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime",
+    "title": "Compose Runtime 1.13：computedStateOf 面向按需计算",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions",
+    "title": "AppFunctions 1.0：把应用能力以受控工具形式暴露给 Agent",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-toolchain-0-14-agentic-development-and-ios-publishing/",
+    "title": "Kotlin Toolchain 0.14：iOS 发布与 Android desugaring 流程收敛",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/edge-to-edge-part-2-insets/",
+    "title": "键盘与系统栏应按不同 Insets 类型协同处理",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://proandroiddev.com/a2ui-on-android-from-chat-text-to-real-screens-with-jetpack-compose-887e4b8d7865",
+    "title": "A2UI 实践：让模型产出受校验的 Compose 界面描述",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.2.2.html",
+    "title": "Android Studio Rabbit 2 2026.2.2 Patch 3 已可用",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/system/insets-ui",
+    "title": "官方 Insets 指南：内置修饰符会随 IME 动画同步更新",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://developer.android.com/ai/appfunctions",
+    "title": "AppFunctions 接入应把发现、权限与执行边界分开设计",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/compose-foundation",
+    "title": "Compose 1.13.1 修复 Lazy 布局缓存窗口变更",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/media3",
+    "title": "Media3 1.11.1 已作为稳定版列出",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://kotlinlang.org/docs/whatsnew25.html",
+    "title": "Kotlin 2.5.0 正式发布，Kotlin/Wasm 转为稳定",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/predictive-back/",
+    "title": "Predictive Back 不能只靠 BackHandler 收尾",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://dev.to/tryreclaim/fitting-a-home-screen-clock-between-widgets-in-jetpack-compose-measure-first-binary-search-the-10el",
+    "title": "Home 屏时钟应先测量再选择字号",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://dev.to/mosmox_studio/jetpack-compose-113-what-is-deprecated-what-changed-and-what-to-migrate-now-56nd",
+    "title": "Compose 1.13 迁移先拆分 TextField 与 Material 2 改造",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://dev.to/atulkumar5772/how-i-built-launched-a-1500-level-android-puzzle-game-in-105-mb-kotlin-jetpack-compose-4ajm",
+    "title": "10.5 MB Compose 游戏的体积控制取舍",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://ktor.io/docs/releases.html",
+    "title": "Ktor 3.6.2 集中修复连接与 WebSocket 稳定性",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/notifications-from-compose/",
+    "title": "通知界面不由 Compose 绘制",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://dev.to/dangnhstudio/what-androids-clipboard-rules-taught-me-while-building-a-clipboard-manager-p95",
+    "title": "剪贴板工具不能再依赖后台常驻读取",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://dev.to/bonfiglioalessio/building-openlauncher-v100-lessons-from-shipping-a-18-mb-jetpack-compose-android-launcher-3gop",
+    "title": "OpenLauncher 用逐项 alpha 避免全屏离屏缓冲",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://dev.to/noloman/what-i-put-in-shared-kotlin-code-and-what-i-kept-native-in-a-remote-jobs-app-4b9a",
+    "title": "共享 KMP 代码应以“一致的业务答案”为边界",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://dev.to/adrian_fathan/shipping-a-manga-webtoon-reader-to-android-desktop-and-kotlinwasm-from-one-compose-codebase-1kdm",
+    "title": "单一 Compose 代码库可覆盖 Android、桌面与 Kotlin/Wasm",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://dev.to/duong_vu_849ad2e23c665cff/android-kotlin-coroutines-scopes-dispatchers-cancellation-316b",
+    "title": "协程的 Scope 必须匹配任务生命周期",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://juejin.cn/post/7714132640048398371",
+    "title": "双端 Android/HarmonyOS 发布流水线要隔离签名与分发边界",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://proandroiddev.com/test-internal-state-in-compose-screenshot-validation-using-compositionlocal-f085146785e1",
+    "title": "截图测试的内部状态注入应与测试框架成熟度分开评估",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp?hl=en",
+    "title": "Android 17 QPR2 已进入 AOSP",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/jetpack/androidx/releases/biometric",
+    "title": "Biometric 1.4.0 发布稳定版",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/training/wearables/versions/emulator/2026/12",
+    "title": "Wear OS 7.1 stable 模拟器支持单手势测试",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/kotlin/multiplatform/plugin?hl=en",
+    "title": "Android KMP 库插件给出 AGP 10 迁移路径",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://blogs.mobilebytesensei.com/blog/glance-widgets/",
+    "title": "Glance 的 Compose 写法仍受 RemoteViews 边界约束",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://dev.to/yonto/testing-a-tv-ui-what-a-unit-test-can-see-and-what-needs-a-device-4lm4",
+    "title": "Android TV 的 Robolectric 测试需显式声明 Leanback 特性",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://dev.to/jimmyagentic/mobile-performance-budgets-how-to-set-measure-and-enforce-them-in-ci-1glk",
+    "title": "把启动、帧时间和包体积设为 CI 性能预算",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://medium.com/%40dosetrack.support/dosetrack-1-6-0-a-water-tracker-and-write-only-health-connect-sync-13a00aacc2c4",
+    "title": "Health Connect 写入同步采用稳定记录 ID 与可重试差分",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://developer.android.com/tools/agents/android-cli/release-notes",
+    "title": "Android CLI 1.1 改用 android preview render 输出 Compose 预览",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://source.android.com/docs/security/bulletin/android-17-qpr2?hl=en",
+    "title": "Android 17 QPR2 的 2026-12-01 补丁级别覆盖该季度安全修复",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://kotlinlang.org/docs/multiplatform/whats-new-compose-113.html",
+    "title": "Compose Multiplatform 1.13.0 缩小 Web 与桌面分发体积",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/tryreclaim/sign-in-with-google-from-an-android-launcher-a-trampoline-in-its-own-task-a-two-part-nonce-and-a-2fcd",
+    "title": "Launcher 内的 Google 登录应隔离到独立 task",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/witspanstudios/i-built-an-android-notification-history-app-the-hardest-part-was-knowing-what-not-to-claim-1mh9",
+    "title": "通知历史产品要把可见记录与完整事实分开表述",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/ishank-dev/google-artemis-hands-on-letting-ai-coding-agents-control-an-android-emulator-over-mcp-6dh",
+    "title": "ARTEMIS 的 agent 自动化应把基准成绩与真实设备验证分开",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://dev.to/nathanguigui/google-play-requires-android-16-api-36-what-to-do-if-your-app-is-blocked-2aj3",
+    "title": "Google Play 的 target API 36 要求已影响新版本提交",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/nathanguigui/android-17-large-screens-and-foldables-what-google-play-will-require-from-your-app-in-2027-3iig",
+    "title": "2027 年 Android 大屏与折叠屏合规将前置到发布计划",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/yonto/one-kotlin-core-for-android-the-iphone-the-mac-and-the-apple-tv-4o6i",
+    "title": "KMP 应把共享核心与平台 UI 边界明确分层",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/assistapp/typo-tolerant-search-on-android-without-a-search-engine-character-trigrams-in-kotlin-3io5",
+    "title": "本地模糊搜索可用 Kotlin 三元字符组加缓存实现",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/team-spotube/how-group-jam-keeps-everyone-in-sync-without-streaming-a-single-byte-of-audio-56ig",
+    "title": "跨端同步播放用共享时钟与锚点，不转发音频",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://dev.to/haseebthedev0/architecting-reliable-geofencing-for-sound-profiles-without-draining-the-battery-2neo",
+    "title": "地理围栏的可靠性与省电需要共同设计",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://developer.android.com/latest-updates/",
+    "title": "Android Studio Rabbit 3 2026.2.3 已列入稳定通道",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://developer.android.com/build/releases/agp-9-5-0-release-notes?hl=en",
+    "title": "AGP 9.5 的升级基线是 Gradle 9.6、JDK 17 与 API 37",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/dhruv_parkash_481aee6275d/building-nebula-music-liquid-glass-ui-synced-lyrics-and-offline-dsp-automix-in-jetpack-compose-1kla",
+    "title": "Nebula Music 用渲染阶段 AGSL 更新避免逐帧重组",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/cipherxdev/locian-v110-100-offline-open-source-llm-app-for-android-lnh",
+    "title": "Locian 1.1.0 把端侧 LLM 的内存与性能指标暴露给用户",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/duong_vu_849ad2e23c665cff/android-room-migration-relations-and-tests-3a73",
+    "title": "Room 迁移应提交 schema JSON 并测试旧库升级路径",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/nesimrazon/from-blender-renders-to-compose-sprite-atlas-and-layers-cad",
+    "title": "Compose 游戏资源应由可再生产的图集管线管理",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://dev.to/devanshu_patil/i-added-group-expense-splitting-to-a-solo-finance-app-heres-the-entire-room-schema-1l5i",
+    "title": "复杂 Room 账本迁移要先建模关系与结算不变量",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://coil-kt.github.io/coil/changelog/",
+    "title": "Coil 3.7.0 提高 Android 下限并接入系统 HttpEngine",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://developer.android.com/develop/ui/compose/bom",
+    "title": "Compose BOM 更新到 2026.12.00",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://dev.to/prikshit/kotlin-250-stable-is-out-dont-move-your-skie-app-off-the-objective-c-framework-yet-4god",
+    "title": "Kotlin 2.5 的 Swift export 迁移需与 SKIE 兼容性分开处理",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://dev.to/team-spotube/building-a-json-theme-engine-for-compose-594o",
+    "title": "Spotube 将 Compose 主题 JSON 预编译为状态属性",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/Kotlin/kotlinx.serialization/blob/master/CHANGELOG.md",
+    "title": "kotlinx.serialization 1.13.0 回滚异常包装破坏性变更",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+    "title": "Android Studio Rabbit 3 已可将 Views 迁移到 Compose",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+    "title": "Android 官方发布大型项目的构建治理指南",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://kotlinlang.org/docs/multiplatform/compose-multiplatform-resources-usage.html",
+    "title": "Compose Multiplatform 资源文档补充跨端加载与导入边界",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+    "title": "ProfilingManager 案例给出线上 ANR 与内存定位的采样护栏",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
+    "title": "Google AI Studio 的 Android 全栈生成能力进入实用链路",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
+    "title": "Android XR 推出智能眼镜音频体验的完整开发路径",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://dev.to/brewkits/agp-9-kotlin-multiplatform-gradlew-test-quietly-runs-about-1-of-your-tests-59p0",
+    "title": "AGP 9 的 KMP 迁移可能让根目录 test 漏跑绝大多数测试",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://dev.to/brewkits/your-ci-gate-has-never-failed-thats-the-problem-33jl",
+    "title": "把“让门禁失败一次”纳入 CI 验收",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://docs.gradle.org/current/release-notes.html",
+    "title": "Gradle 9.9.4 提升 Kotlin DSL 增量编译效率",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=dfEajV0ZCMM",
+    "title": "Android Developers Backstage 汇总 Android Dev Summit 的工具与性能更新",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.reddit.com/r/KotlinToolchain/comments/1yhh313/kotlin_toolchain_015_the_technical_highlights/",
+    "title": "Kotlin Toolchain 0.15 更新默认依赖组合与 KMP 产物支持",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.00798",
+    "title": "J2KMigBench 用真实迁移 PR 评估 Java 到 Kotlin 的 LLM 迁移能力",
+    "date": "2026-12-12"
+  }
+]
