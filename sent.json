@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/why-your-compose-tests-started-failing-the-v2-test-dispatcher-explained-3d0o",
-    "title": "Compose UI 测试的 v2 Dispatcher：迁移后为何断言时序变化",
-    "date": "2026-11-12"
-  },
-  {
-    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/the-launcher-that-outlives-your-ui-field-notes-on-rememberlauncherforactivityresult-18lo",
-    "title": "rememberLauncherForActivityResult：别让系统结果与 Compose 状态脱节",
-    "date": "2026-11-12"
-  },
-  {
-    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/pixels-are-not-free-right-size-share-and-release-bitmaps-before-android-does-it-for-you-n4p",
-    "title": "Bitmap 内存实战：按显示尺寸解码，而不是按文件体积判断",
-    "date": "2026-11-12"
-  },
-  {
-    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/six-builders-one-mental-model-choosing-the-right-kotlin-coroutine-builder-in-a-production-2cig",
-    "title": "Kotlin 协程 Builder 的生产选择：用失败传播和返回值做决策",
-    "date": "2026-11-12"
-  },
-  {
-    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/when-the-window-lies-compose-apps-that-survive-resizing-folding-and-docking-i25",
-    "title": "Compose 自适应界面：以 Window 为输入，并为重建与折叠做测试",
-    "date": "2026-11-12"
-  },
-  {
     "url": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.2.2",
     "title": "Android Studio Rabbit 2 2026.2.2 Patch 1 与 AGP 9.5.1 已发布",
     "date": "2026-11-13"
@@ -828,5 +803,15 @@
     "url": "https://arxiv.org/abs/2612.00798",
     "title": "J2KMigBench 用真实迁移 PR 评估 Java 到 Kotlin 的 LLM 迁移能力",
     "date": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/google/ksp/releases/tag/2.3.14",
+    "title": "KSP 2.3.14 修复并发执行下符号丢失问题",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/Kotlin/dataframe/releases/tag/v0.15",
+    "title": "Kotlin DataFrame 0.15.0 加入 CSV 与地理数据能力",
+    "date": "2026-12-13"
   }
 ]
