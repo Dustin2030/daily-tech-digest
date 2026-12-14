@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.2.2",
-    "title": "Android Studio Rabbit 2 2026.2.2 Patch 1 与 AGP 9.5.1 已发布",
-    "date": "2026-11-13"
-  },
-  {
-    "url": "https://dev.to/software_mvp-factory/wiring-grpc-web-to-a-kotlin-multiplatform-backend-2619",
-    "title": "KMP 对接 gRPC-Web：把传输差异收敛到 expect/actual 边界",
-    "date": "2026-11-13"
-  },
-  {
-    "url": "https://dev.to/tryreclaim/tasks-on-an-android-home-screen-store-the-day-not-the-instant-and-dont-trust-delay-to-find-56nf",
-    "title": "Android 日期状态：用 LocalDate/epochDay，而不是“午夜时间戳”",
-    "date": "2026-11-13"
-  },
-  {
-    "url": "https://dev.to/linkbruno/7-tools-for-testing-ios-universal-links-and-android-app-links-before-your-users-find-the-bugs-k29",
-    "title": "Android App Links 发布前的验证清单",
-    "date": "2026-11-13"
-  },
-  {
-    "url": "https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler",
-    "title": "Compose Compiler Gradle Plugin：配置与迁移要点",
-    "date": "2026-11-13"
-  },
-  {
     "url": "https://dev.to/vidur_saini/how-to-add-customer-support-chat-to-an-android-app-kotlin-2026-4hih",
     "title": "Compose 接入应用内客服：把会话入口、身份与通知链路一起设计",
     "date": "2026-11-14"
@@ -813,5 +788,15 @@
     "url": "https://github.com/Kotlin/dataframe/releases/tag/v0.15",
     "title": "Kotlin DataFrame 0.15.0 加入 CSV 与地理数据能力",
     "date": "2026-12-13"
+  },
+  {
+    "url": "https://dev.to/nesimrazon/crash-only-on-old-android-make-lint-newapi-stop-the-build-5a52",
+    "title": "把 Lint NewApi 升格为旧系统崩溃的构建门禁",
+    "date": "2026-12-14"
+  },
+  {
+    "url": "https://dev.to/duong_vu_849ad2e23c665cff/reliable-workmanager-background-sync-on-android-34p4",
+    "title": "WorkManager 同步应以本地 outbox 和唯一任务保证幂等",
+    "date": "2026-12-14"
   }
 ]
