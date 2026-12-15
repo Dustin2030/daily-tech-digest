@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://dev.to/vidur_saini/how-to-add-customer-support-chat-to-an-android-app-kotlin-2026-4hih",
-    "title": "Compose 接入应用内客服：把会话入口、身份与通知链路一起设计",
-    "date": "2026-11-14"
-  },
-  {
-    "url": "https://dev.to/nesimrazon/game-feel-in-jetpack-compose-without-a-game-engine-4o70",
-    "title": "无游戏引擎的 Compose 游戏反馈：把逐帧更新限制在 Canvas 绘制层",
-    "date": "2026-11-14"
-  },
-  {
-    "url": "https://dev.to/ashwar_sadh_f7abe6f82c8e9/which-file-is-this-thumbnail-matching-an-on-screen-photo-to-its-file-with-a-64-bit-difference-1cjn",
-    "title": "Android 图片匹配：用 64 位差异哈希替代不可靠的时间戳猜测",
-    "date": "2026-11-14"
-  },
-  {
-    "url": "https://dev.to/sivavishnu_r_1ee8971ed42d/below-the-waterline-running-compose-state-where-there-is-no-screen-46pg",
-    "title": "Compose State 走出 UI：评估 AppState 时先划清生命周期与进程边界",
-    "date": "2026-11-14"
-  },
-  {
-    "url": "https://developer.android.google.cn/blog/posts/open-source-google-sign-in-unity",
-    "title": "Unity 的开源 Google 登录插件：以 Credential Manager 替换旧式 Android 桥接",
-    "date": "2026-11-14"
-  },
-  {
     "url": "https://dev.to/starebrain/building-an-ai-agent-for-android-part-24-accessibilityservice-reading-the-screen-and-h9h",
     "title": "Android Agent 实战：AccessibilityService 的读屏与操作边界",
     "date": "2026-11-15"
@@ -798,5 +773,20 @@
     "url": "https://dev.to/duong_vu_849ad2e23c665cff/reliable-workmanager-background-sync-on-android-34p4",
     "title": "WorkManager 同步应以本地 outbox 和唯一任务保证幂等",
     "date": "2026-12-14"
+  },
+  {
+    "url": "https://dev.to/hyunseob/turn-a-spare-android-phone-into-a-remote-mcp-server-no-pc-no-root-embedded-tailscale-1iek",
+    "title": "DroidPod 把闲置 Android 设备变为远程 MCP 服务器",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://dev.to/alexjordan547/measuring-time-spent-in-another-android-app-without-usagestatsmanager-50jp",
+    "title": "跨应用使用时长统计要处理多任务与归因边界",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://dev.to/software_mvp-factory/wiring-androids-neural-networks-api-to-a-quantized-on-device-diffusion-model-48ff",
+    "title": "量化扩散模型接入 Android NNAPI 时需先验证设备级性能与内存",
+    "date": "2026-12-15"
   }
 ]
