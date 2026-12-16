@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://dev.to/starebrain/building-an-ai-agent-for-android-part-24-accessibilityservice-reading-the-screen-and-h9h",
-    "title": "Android Agent 实战：AccessibilityService 的读屏与操作边界",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://dev.to/thekillsquad007/running-qwen-3-on-a-five-year-old-android-phone-with-litert-lm-what-i-measured-3mo4",
-    "title": "LiteRT-LM 跑 Qwen3：低端 Android 设备的 GPU 优先与崩溃回退",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://dev.to/ujjaval_saini/how-i-built-reel-counter-engineering-an-accessibility-driven-short-form-video-tracker-blocker-in-android-kotlin-jetpack-compose-2d7j",
-    "title": "无障碍驱动的短视频使用统计：用签名差分避免重复计数",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://blog.jetbrains.com/kotlin/2026/10/start-your-next-kmp-app-with-kotlin-toolchain-0-13/",
-    "title": "Kotlin Toolchain 0.13：新 KMP 项目的统一 CLI 与原生缓存能力",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://developer.android.com/studio/releases",
-    "title": "Android Studio Rabbit 2：ACP Agent、LeakCanary 与 XR 调试能力",
-    "date": "2026-11-15"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/compose-navigation-type-safety/",
     "title": "用类型安全导航替代字符串路由",
     "date": "2026-11-16"
@@ -788,5 +763,30 @@
     "url": "https://dev.to/software_mvp-factory/wiring-androids-neural-networks-api-to-a-quantized-on-device-diffusion-model-48ff",
     "title": "量化扩散模型接入 Android NNAPI 时需先验证设备级性能与内存",
     "date": "2026-12-15"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "AndroidX Biometric 1.4.0 与 Biometric Compose 1.4.0 发布",
+    "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Android CLI 新增 Compose Preview、Crashlytics 与 R8 分析",
+    "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Compose 性能 Skill 将重组与布局陷阱纳入 agent 审查",
+    "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Compose Multiplatform 1.13.0 改进 iOS、Web 与桌面启动",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Ktor 3.6.2 修复重定向泄漏与多项网络安全问题",
+    "url": "https://github.com/ktorio/ktor/releases/tag/3.6.2"
   }
 ]
