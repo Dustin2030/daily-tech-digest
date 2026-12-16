@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "title": "⚠️ OpenAI、微软、英伟达与 Notion 发起智能体上下文互通倡议",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://docs.bailian.console.aliyun.com/en/model-studio/newly-released-models",
-    "title": "⚠️ Qwen3.8-Omni-Flash 上线全球多模态部署",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://cloud.tencent.com/announce/detail/2611",
-    "title": "腾讯云调整混元 3D 3.6 与 Texture 的分档计费",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-5qxq-cgm8-6j7r",
-    "title": "⚠️ node-tar 两项高危拒绝服务漏洞公开，8.0.0 已修复",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.spa.gov.sa/en/N2745809",
-    "title": "区域动态：沙特称拦截一枚指向利雅得的弹道导弹",
-    "date": "2026-12-08"
-  },
-  {
     "url": "https://platform.claude.com/docs/en/release-notes/overview",
     "title": "⚠️ Claude Platform 推出 Terraform Provider Beta 与集中式管理",
     "date": "2026-12-09"
@@ -138,5 +113,30 @@
     "url": "https://api-docs.deepseek.com/news/news261214/",
     "title": "⚠️ DeepSeek-V4.1-Flash-1214 上线 Web、App 与 API",
     "date": "2026-12-15"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "title": "英国 CMA 要求 WhatsApp 在调查期间允许第三方 AI 智能体接入",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/openai/codex/releases",
+    "title": "⚠️ Codex CLI 0.178.0 将新会话默认模型切至 GPT-6.3 Astra",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
+    "title": "⚠️ Claude Desktop 的 SSH 会话正式可用",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+    "title": "⚠️ Claude Code 开放 MCP 事件订阅 Beta",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2755385",
+    "title": "区域动态：沙特内阁审议 G20 经济与投资合作",
+    "date": "2026-12-16"
   }
 ]
