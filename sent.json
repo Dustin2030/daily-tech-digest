@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/compose-navigation-type-safety/",
-    "title": "用类型安全导航替代字符串路由",
-    "date": "2026-11-16"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/kmp-publishing-is-a-contract/",
-    "title": "KMP 库发布的 target 列表也是兼容性承诺",
-    "date": "2026-11-16"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/stability-and-strong-skipping-part-2/",
-    "title": "Compose 强跳过改变了优化重点",
-    "date": "2026-11-16"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/stability-and-strong-skipping-part-1/",
-    "title": "Compose 稳定性应先读编译器报告",
-    "date": "2026-11-16"
-  },
-  {
-    "url": "https://developer.android.com/kotlin/multiplatform/viewmodel",
-    "title": "KMP 共享 ViewModel 的依赖与 Swift 导出边界",
-    "date": "2026-11-16"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/baseline-profiles/",
     "title": "Baseline Profile 解决的是首装/首跑性能，不是重组问题",
     "date": "2026-11-17"
@@ -788,5 +763,25 @@
     "date": "2026-12-16",
     "title": "Ktor 3.6.2 修复重定向泄漏与多项网络安全问题",
     "url": "https://github.com/ktorio/ktor/releases/tag/3.6.2"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Google Play 将动态内存、位图与 DEX 优化纳入 Vitals 工作流",
+    "url": "https://developer.android.com/blog/posts/notes-from-google-play-2026"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "A2UI 教程演示用现有 Compose 组件承接 agent 回复",
+    "url": "https://dev.to/diego_f_caetano/a2ui-with-jetpack-compose-a-hands-on-tutorial-with-custom-components-4p2k"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Kotlin/Java 的 YYYY 日期格式会在年末产生错误年份",
+    "url": "https://dev.to/rinaooooooo/your-yyyy-date-format-breaks-on-december-27-this-year-23jn"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Compose 1.13 / Material 3 1.5 升级应先处理 Slider 与 TextField 变更",
+    "url": "https://medium.com/%40madhuri.sharma921/compose-1-13-and-material-3-1-5-what-breaks-when-you-upgrade-c4b23aeb3568"
   }
 ]
