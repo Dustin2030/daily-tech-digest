@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "⚠️ Claude Platform 推出 Terraform Provider Beta 与集中式管理",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-    "title": "⚠️ Claude Code 2.1.339 发布",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://docs.bailian.console.aliyun.com/en/model-studio/newly-released-models",
-    "title": "阿里云百炼上线 HappyWan 视频生成模型",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.woshipm.com/news?auction_no_set=147109",
-    "title": "字节跳动据报调整组织架构，梁汝波兼任大模型部门负责人",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.justoglobal.com/news",
-    "title": "WhatsApp、Telegram 与 Signal 面临印度 SIM 绑定合规期限",
-    "date": "2026-12-09"
-  },
-  {
     "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
     "title": "⚠️ Claude Managed Agents 增加工具权限策略",
     "date": "2026-12-10"
@@ -138,5 +113,25 @@
     "url": "https://www.spa.gov.sa/en/N2755385",
     "title": "区域动态：沙特内阁审议 G20 经济与投资合作",
     "date": "2026-12-16"
+  },
+  {
+    "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+    "title": "⚠️ Claude Platform 的 OpenTelemetry 链路追踪正式可用",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+    "title": "⚠️ Claude Enterprise 的 MCP 隧道正式可用",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "title": "Claude 为插件开放 Sign in with Claude Beta",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.spa.gov.sa/N2755625",
+    "title": "区域动态：沙特将在 2030 年担任 G20 主席国并主办峰会",
+    "date": "2026-12-17"
   }
 ]
