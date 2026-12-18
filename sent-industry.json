@@ -1,40 +1,5 @@
 [
   {
-    "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
-    "title": "⚠️ Claude Managed Agents 增加工具权限策略",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-    "title": "⚠️ Claude Code 2.1.341 增加网关与自托管能力",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api",
-    "title": "⚠️ Claude Console / Enterprise 可通过 Admin API 管理 IP 白名单",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://claude.com/changelog/explore-is-now-in-beta",
-    "title": "Claude Team / Enterprise 上线 Explore Beta",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://github.com/signalapp/Signal-Android/commits",
-    "title": "Signal Android 准备发布 8.38.3",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://docs.gitlab.com/releases/19/gitlab-19-5-released/",
-    "title": "⚠️ GitLab 发布 19.6.3、19.5.10 与 19.4.12 安全补丁",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.jenkins.io/security/advisory/2026-12-09/",
-    "title": "⚠️ Jenkins 修复 Git client 高危命令注入等多项插件漏洞",
-    "date": "2026-12-10"
-  },
-  {
     "url": "https://www.business-standard.com/technology/tech-news/dot-drops-mandatory-jan-1-deadline-for-sim-binding-norms-for-ott-platforms-126121001488_1.html",
     "title": "印度放宽 WhatsApp、Telegram、Signal 的 SIM 绑定过渡要求",
     "date": "2026-12-11"
@@ -133,5 +98,50 @@
     "url": "https://www.spa.gov.sa/N2755625",
     "title": "区域动态：沙特将在 2030 年担任 G20 主席国并主办峰会",
     "date": "2026-12-17"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+    "title": "Claude Sheets 正式可用",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+    "title": "Claude Whiteboards 正式可用",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog?product=claude",
+    "title": "Claude Motion 面向 Team 与 Enterprise 正式可用",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog",
+    "title": "⚠️ Claude Enterprise Frontier Safeguards 增加零数据保留 Beta",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog",
+    "title": "Claude Enterprise 推出 Smart Reports MCP Beta",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/changelog?date=2026-09-04&index=1",
+    "title": "⚠️ Codex CLI 0.179.0 发布",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://developer.android.com/about/versions/17/qpr3/release-notes",
+    "title": "Android 17 QPR 3 Beta 6 发布",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://aws.amazon.com/security/security-bulletins/2026-226-aws/",
+    "title": "AWS 披露 CDK Lambda 打包命令注入漏洞",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2756647",
+    "title": "区域动态：沙特拦截射向东部地区的两枚弹道导弹",
+    "date": "2026-12-18"
   }
 ]
