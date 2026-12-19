@@ -1,40 +1,5 @@
 [
   {
-    "url": "https://www.business-standard.com/technology/tech-news/dot-drops-mandatory-jan-1-deadline-for-sim-binding-norms-for-ott-platforms-126121001488_1.html",
-    "title": "印度放宽 WhatsApp、Telegram、Signal 的 SIM 绑定过渡要求",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-    "title": "⚠️ Claude Duet 结束研究预览并扩大开放",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-    "title": "⚠️ Claude Code 2.1.345 发布工作流恢复与企业登录改进",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://claude.com/changelog/claude-code-code-mode",
-    "title": "⚠️ Claude Code 的 Code Mode 扩展至 Bedrock、Google Cloud 与 Microsoft Foundry",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/api/go/beta/organization/apps/project_tag_keys/list",
-    "title": "⚠️ Claude Enterprise Admin API 开放项目标签管理 Beta",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://source.android.com/docs/security/bulletin/googlebook/2026/2026-12-01",
-    "title": "⚠️ Googlebook OS 发布 12 月安全公告",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://apnews.com/article/dc815e9bf1d8f3872d8c4c37b4b868a1",
-    "title": "区域动态：沙特王储将缺席 G20 峰会",
-    "date": "2026-12-11"
-  },
-  {
     "url": "https://pingoru.io/providers/respondio/incidents/12535006",
     "title": "WhatsApp Business API 出现消息收发异常",
     "date": "2026-12-15"
@@ -143,5 +108,45 @@
     "url": "https://www.spa.gov.sa/en/N2756647",
     "title": "区域动态：沙特拦截射向东部地区的两枚弹道导弹",
     "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog/files-now-work-with-connectors",
+    "title": "Claude 连接器文件传输正式可用",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.mlex.com/mlex/articles/2569316/slack-tells-uk-court-that-microsoft-s-teams-bundle-amplified-pandemic-damage",
+    "title": "Slack 在英国诉讼中反驳 Teams 捆绑抗辩",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+    "title": "⚠️ Claude Code 自托管 Agent Proxy 开放 Beta",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+    "title": "⚠️ Claude Messages API 的 MCP 连接器支持工具返回图片",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+    "title": "GitHub Apps 支持 Actions 工作负载身份联合预览",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-352-01.json",
+    "title": "⚠️ CISA 披露 LlamaFactory FSDP2 检查点反序列化可导致任意代码执行",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.samr.gov.cn/fldes/tzgg/ftj/art/2026/art_754077fadfbb43b0aa7006174c99ade7.html",
+    "title": "市场监管总局附条件批准美团收购麦芽田",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2757409",
+    "title": "区域动态：沙特为 HUMAIN AI 数据中心签署电力基础设施合同",
+    "date": "2026-12-19"
   }
 ]
