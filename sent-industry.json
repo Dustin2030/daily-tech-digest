@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://pingoru.io/providers/respondio/incidents/12535006",
+    "title": "WhatsApp Business API 出现消息收发异常",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://claude.com/changelog/plugins-api-is-generally-available",
+    "title": "⚠️ Claude Enterprise Plugins API 正式可用",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/changelog?type=chatgpt-desktop-app",
+    "title": "⚠️ ChatGPT 将 Chat、Work 与 Codex 统一到同一使用额度",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "title": "⚠️ DeepSeek-V4.1-Flash-1214 上线 Web、App 与 API",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "title": "英国 CMA 要求 WhatsApp 在调查期间允许第三方 AI 智能体接入",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/openai/codex/releases",
+    "title": "⚠️ Codex CLI 0.178.0 将新会话默认模型切至 GPT-6.3 Astra",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
+    "title": "⚠️ Claude Desktop 的 SSH 会话正式可用",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+    "title": "⚠️ Claude Code 开放 MCP 事件订阅 Beta",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2755385",
+    "title": "区域动态：沙特内阁审议 G20 经济与投资合作",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+    "title": "⚠️ Claude Platform 的 OpenTelemetry 链路追踪正式可用",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+    "title": "⚠️ Claude Enterprise 的 MCP 隧道正式可用",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "title": "Claude 为插件开放 Sign in with Claude Beta",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.spa.gov.sa/N2755625",
+    "title": "区域动态：沙特将在 2030 年担任 G20 主席国并主办峰会",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+    "title": "Claude Sheets 正式可用",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+    "title": "Claude Whiteboards 正式可用",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog?product=claude",
+    "title": "Claude Motion 面向 Team 与 Enterprise 正式可用",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog",
+    "title": "⚠️ Claude Enterprise Frontier Safeguards 增加零数据保留 Beta",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog",
+    "title": "Claude Enterprise 推出 Smart Reports MCP Beta",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/changelog?date=2026-09-04&index=1",
+    "title": "⚠️ Codex CLI 0.179.0 发布",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://developer.android.com/about/versions/17/qpr3/release-notes",
+    "title": "Android 17 QPR 3 Beta 6 发布",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://aws.amazon.com/security/security-bulletins/2026-226-aws/",
+    "title": "AWS 披露 CDK Lambda 打包命令注入漏洞",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2756647",
+    "title": "区域动态：沙特拦截射向东部地区的两枚弹道导弹",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://claude.com/changelog/files-now-work-with-connectors",
+    "title": "Claude 连接器文件传输正式可用",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.mlex.com/mlex/articles/2569316/slack-tells-uk-court-that-microsoft-s-teams-bundle-amplified-pandemic-damage",
+    "title": "Slack 在英国诉讼中反驳 Teams 捆绑抗辩",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+    "title": "⚠️ Claude Code 自托管 Agent Proxy 开放 Beta",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+    "title": "⚠️ Claude Messages API 的 MCP 连接器支持工具返回图片",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+    "title": "GitHub Apps 支持 Actions 工作负载身份联合预览",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-352-01.json",
+    "title": "⚠️ CISA 披露 LlamaFactory FSDP2 检查点反序列化可导致任意代码执行",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.samr.gov.cn/fldes/tzgg/ftj/art/2026/art_754077fadfbb43b0aa7006174c99ade7.html",
+    "title": "市场监管总局附条件批准美团收购麦芽田",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2757409",
+    "title": "区域动态：沙特为 HUMAIN AI 数据中心签署电力基础设施合同",
+    "date": "2026-12-19"
+  }
+]
