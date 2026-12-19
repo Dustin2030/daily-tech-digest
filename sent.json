@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/deferred-reads/",
-    "title": "高频状态应延迟读取到 layout 或 draw 阶段",
-    "date": "2026-11-18"
-  },
-  {
-    "url": "https://www.revenuecat.com/blog/engineering/android-paywall-improve",
-    "title": "Compose 的跳过重组不代表没有计算成本",
-    "date": "2026-11-18"
-  },
-  {
-    "url": "https://www.grokkingandroid.com/a-rough-first-sketch-of-the-compose-runtime/",
-    "title": "读懂 Compose Runtime 的关键对象，才能解释重组链路",
-    "date": "2026-11-18"
-  },
-  {
-    "url": "https://ardakazanci.com/posts/building-reliable-text-editing-in-compose/",
-    "title": "Compose 文本编辑应以 TextFieldState 与缓冲区事务组织",
-    "date": "2026-11-18"
-  },
-  {
-    "url": "https://ardakazanci.com/posts/type-safe-deep-links-jetpack-navigation-3/",
-    "title": "Navigation 3 的类型安全深链应把 URI 当作外部契约",
-    "date": "2026-11-18"
-  },
-  {
     "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release",
     "title": "Jetpack Compose 1.13 正式发布",
     "date": "2026-11-19"
@@ -773,5 +748,20 @@
     "date": "2026-12-18",
     "title": "Gradle 10 将移除已弃用的 Software Model",
     "url": "https://blog.gradle.org/software-model-removal-gradle-10"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "WorkManager 的“每日提醒”首轮可能不在用户选定日期触发",
+    "url": "https://dev.to/alexjordan547/workmanager-scheduled-our-first-daily-reminder-for-the-day-after-tomorrow-33a7"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "CameraX 同时录制相机、麦克风与系统音频需处理 Audio Focus 和暂停边界",
+    "url": "https://dev.to/lancer0076/soundcam-android-dual-audio-mixer-camerax-5cf8"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Compose Multiplatform 的歌词同步应把 LRC 当作宽松外部格式处理",
+    "url": "https://dev.to/team-spotube/synced-lyrics-and-the-lrc-format-3fko"
   }
 ]
