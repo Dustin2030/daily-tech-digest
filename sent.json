@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release",
-    "title": "Jetpack Compose 1.13 正式发布",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
-    "title": "Google Play 将对自适应应用引入硬性质量门槛",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
-    "title": "Google Play 发布折叠屏/大屏游戏质量要求路线图",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/webkit",
-    "title": "AndroidX WebKit 1.18.0 稳定版发布",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/measuring-with-the-tools/",
-    "title": "Compose 性能诊断应让工具各司其职",
-    "date": "2026-11-19"
-  },
-  {
     "url": "https://india.droidcon.com/droidcon-agenda",
     "title": "droidcon India 2026 今日开幕：Compose 与 Android 图形议题集中亮相",
     "date": "2026-11-20"
@@ -763,5 +738,25 @@
     "date": "2026-12-19",
     "title": "Compose Multiplatform 的歌词同步应把 LRC 当作宽松外部格式处理",
     "url": "https://dev.to/team-spotube/synced-lyrics-and-the-lrc-format-3fko"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "CameraX 测光应把主体位置转成 MeteringPoint，而非相信中心平均曝光",
+    "url": "https://dev.to/chobonggi3/why-night-selfies-come-out-black-or-yellow-what-android-auto-exposure-actually-meters-camerax-3j2p"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "将 JPEG 压到指定体积应二分质量并设置缩放兜底",
+    "url": "https://dev.to/chobonggi3/hitting-100-kb-exactly-jpeg-quality-binary-search-on-android-and-when-it-cant-m7l"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Hilt 的关键边界是生成构造链与显式绑定第三方类型",
+    "url": "https://dev.to/duong_vu_849ad2e23c665cff/hilt-dependency-injection-on-android-without-the-magic-nci"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "inline reified 以调用点展开换取运行时类型信息",
+    "url": "https://dev.to/byteorbit/kotlin-inline-reified-how-it-works-bytecode-interface-limits-and-android-patterns-tested-on-a76"
   }
 ]
