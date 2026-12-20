@@ -148,5 +148,20 @@
     "url": "https://www.spa.gov.sa/en/N2757409",
     "title": "区域动态：沙特为 HUMAIN AI 数据中心签署电力基础设施合同",
     "date": "2026-12-19"
+  },
+  {
+    "url": "https://x.com/trq212/status/2134383291226787907",
+    "title": "⚠️ Codex 上线 Streamer Mode",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+    "title": "Qwen Code v0.30.8 发布企业级 Managed Agent 能力",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "title": "Google 开源 SpannerCG，面向编码智能体提供代码图谱 MCP 工具",
+    "date": "2026-12-20"
   }
 ]
