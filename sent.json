@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://india.droidcon.com/droidcon-agenda",
-    "title": "droidcon India 2026 今日开幕：Compose 与 Android 图形议题集中亮相",
-    "date": "2026-11-20"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions",
-    "title": "AppFunctions 1.0.0 转为稳定版",
-    "date": "2026-11-20"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/camera",
-    "title": "CameraX 1.7.0 稳定版发布",
-    "date": "2026-11-20"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/navigation3",
-    "title": "Navigation3 1.2.2 修复打断返回时的共享条目渲染",
-    "date": "2026-11-20"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle",
-    "title": "Lifecycle 2.11.1 修正 currentStateFlow 的实例语义",
-    "date": "2026-11-20"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/core",
-    "title": "Core 与 Core-KTX 1.19.1 稳定更新",
-    "date": "2026-11-20"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/testing-apis/",
     "title": "Compose 测试：先决定测试层级，再写 finder/action/assertion",
     "date": "2026-11-21"
@@ -758,5 +728,40 @@
     "date": "2026-12-20",
     "title": "inline reified 以调用点展开换取运行时类型信息",
     "url": "https://dev.to/byteorbit/kotlin-inline-reified-how-it-works-bytecode-interface-limits-and-android-patterns-tested-on-a76"
+  },
+  {
+    "url": "https://developer.android.google.cn/jetpack/androidx/releases/activity?hl=en",
+    "title": "Activity 1.13.1 修复 reportFullyDrawn 的权限异常",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://developer.android.google.cn/jetpack/androidx/releases/core?hl=en",
+    "title": "AndroidX Core 1.20.0 增加生命周期绑定的 View 监听器",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://dev.to/guy_eshel/loop-video-in-jetpack-compose-with-media3-exoplayer-309a",
+    "title": "Compose 中循环播放 Media3 视频要把播放器生命周期收回到界面生命周期",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://dev.to/chobonggi3/same-date-two-hijri-days-computing-the-islamic-date-offline-in-kotlin-tabular-vs-umm-al-qura-4log",
+    "title": "Kotlin 离线显示回历日期需明确选择历法规则",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://kotlinlang.org/docs/releases.html",
+    "title": "Kotlin 2.5.0 进入稳定支持线",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://dev.to/tryreclaim/hold-to-add-a-press-and-slide-menu-in-jetpack-compose-that-keeps-the-keyboard-up-k1b",
+    "title": "Compose 长按滑动菜单示例处理了跨窗口命中测试",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://dev.to/mech_app_ai/9lives-one-test-suite-for-playwright-native-android-and-native-ios-6kn",
+    "title": "9lives 尝试以统一测试抽象覆盖 Web、原生 Android 与 iOS",
+    "date": "2026-12-21"
   }
 ]
