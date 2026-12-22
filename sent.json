@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/testing-apis/",
-    "title": "Compose 测试：先决定测试层级，再写 finder/action/assertion",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/semantics-tree-testing/",
-    "title": "Compose UI 测试应优先查询语义树，而非滥用 testTag",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://proandroiddev.com/android-ui-thread-vs-renderthread-3f54bb74340f",
-    "title": "排查 Android 卡顿要区分 UI Thread、RenderThread 与 GPU",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://proandroiddev.com/migrating-a-real-android-app-to-kotlin-multiplatform-4-4-shipping-webassembly-to-productio-e863738a8151",
-    "title": "KMP 迁移终章：Wasm 可运行不等于可上线",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-toolchain-0-14-agentic-development-and-ios-publishing/",
-    "title": "Kotlin Toolchain 0.14：TestFlight 发布与 Android desugaring 进一步收敛",
-    "date": "2026-11-21"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/synchronisation/",
     "title": "Compose 测试的 flaky 根因：不可空闲的动画与框架看不见的异步工作",
     "date": "2026-11-22"
@@ -763,5 +738,35 @@
     "url": "https://dev.to/mech_app_ai/9lives-one-test-suite-for-playwright-native-android-and-native-ios-6kn",
     "title": "9lives 尝试以统一测试抽象覆盖 Web、原生 Android 与 iOS",
     "date": "2026-12-21"
+  },
+  {
+    "url": "https://chetan-garg36.medium.com/my-kotlin-flow-refused-to-crash-and-thats-the-bug-a6e8ace86845",
+    "title": "Kotlin Flow 的 catch 可能吞掉断言错误",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
+    "title": "Kotlin 开发者调研把验证能力列为 AI 编码的核心缺口",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp",
+    "title": "trivago 用 KMP 合并 iOS 与 Android 前先建测试和灰度护栏",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://medium.com/%40kmpbits/spec-chassis-convention-plugins-and-build-logic-in-kotlin-multiplatform-kmp-bits-19ab28d41fab",
+    "title": "KMP 多模块工程应把重复 Gradle 配置前移到 convention plugins",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://touchlab.co/implementation-agnostic-e2e-testing-android",
+    "title": "Agent 时代的 Android E2E 测试应验证契约而非内部调用链",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://dev.to/naishal988/building-melomix-a-kotlin-android-music-player-with-apple-music-inspired-liquid-glass-ui-1kkb",
+    "title": "Compose 音乐播放器案例把 UI 视觉目标与 Media3 生命周期问题分开处理",
+    "date": "2026-12-22"
   }
 ]
