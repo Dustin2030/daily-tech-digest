@@ -1,25 +1,5 @@
 [
   {
-    "url": "https://pingoru.io/providers/respondio/incidents/12535006",
-    "title": "WhatsApp Business API 出现消息收发异常",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://claude.com/changelog/plugins-api-is-generally-available",
-    "title": "⚠️ Claude Enterprise Plugins API 正式可用",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://learn.chatgpt.com/docs/changelog?type=chatgpt-desktop-app",
-    "title": "⚠️ ChatGPT 将 Chat、Work 与 Codex 统一到同一使用额度",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://api-docs.deepseek.com/news/news261214/",
-    "title": "⚠️ DeepSeek-V4.1-Flash-1214 上线 Web、App 与 API",
-    "date": "2026-12-15"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
     "title": "英国 CMA 要求 WhatsApp 在调查期间允许第三方 AI 智能体接入",
     "date": "2026-12-16"
@@ -178,5 +158,35 @@
     "url": "https://www.spa.gov.sa/en/N2761481",
     "title": "沙特吉赞工业港码头遇袭，造成 1 死 2 伤",
     "date": "2026-12-22"
+  },
+  {
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+    "title": "⚠️ Codex CLI 0.180.0 增加本地执行治理与长任务跟踪",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+    "title": "⚠️ OpenAI 将停止支持 Intel Mac 上的 Codex",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://claude.com/changelog/projects-can-message-each-other",
+    "title": "Claude Projects 开放跨项目消息 Beta",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://live.euronext.com/en/financial-news/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents",
+    "title": "印度竞争监管机构审查 WhatsApp 限制第三方 AI 智能体",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://minimax.cn/blog/eda-chip-design",
+    "title": "MiniMax 与四家 EDA 企业合作推进芯片设计智能体",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2763008",
+    "title": "沙特举办阿拉伯数字政府负责人会议",
+    "date": "2026-12-23"
   }
 ]
