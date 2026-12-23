@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/synchronisation/",
-    "title": "Compose 测试的 flaky 根因：不可空闲的动画与框架看不见的异步工作",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/android-developer-verification-2027",
-    "title": "Android 开发者验证将于 2027 年扩展至更多应用分发渠道",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
-    "title": "库作者应收紧 consumer keep rules，给下游 App 留出 R8 优化空间",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://medium.com/%40mirzemehdi/koko-kmp-starter-kit-part-4-monetization-and-growth-f0030fe32f5a",
-    "title": "KMP Starter Kit 把订阅、埋点、开关和通知纳入同一跨端骨架",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://proandroiddev.com/kmp-networking-native-viewmodels-cf6fb357b012",
-    "title": "KMP 网络层可共享，但 Android 与 iOS 的 ViewModel 不必强行统一",
-    "date": "2026-11-22"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/common-testing-patterns/",
     "title": "Compose 测试套件应按失败类型分层，而不是堆“能渲染”断言",
     "date": "2026-11-23"
@@ -768,5 +743,25 @@
     "url": "https://dev.to/naishal988/building-melomix-a-kotlin-android-music-player-with-apple-music-inspired-liquid-glass-ui-1kkb",
     "title": "Compose 音乐播放器案例把 UI 视觉目标与 Media3 生命周期问题分开处理",
     "date": "2026-12-22"
+  },
+  {
+    "url": "https://dev.to/auvro_islam/making-an-android-alarm-that-actually-rings-from-a-react-native-app-50fk",
+    "title": "Android 闹钟可靠性仍取决于 Exact Alarm、全屏通知与厂商策略的组合",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://kotlinlang.org/lts/",
+    "title": "Kotlin LTS 为无法即时升级的团队提供定向安全回补",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://medium.com/kotlin-academy/the-four-building-blocks-of-every-good-compose-transition-and-a-coroutinescope-debate-023bc7130483",
+    "title": "Compose 过渡效果应区分绘制变化、尺寸变化与位移",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://medium.com/kotlin-academy/the-four-building-blocks-of-every-good-compose-transition-and-a-coroutinescope-debate-023bc7130483#coroutinescope",
+    "title": "协程并发等待可用 coroutineScope 收敛子任务生命周期",
+    "date": "2026-12-23"
   }
 ]
