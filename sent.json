@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/common-testing-patterns/",
-    "title": "Compose 测试套件应按失败类型分层，而不是堆“能渲染”断言",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://developer.android.com/topic/libraries/architecture/appstate/state-beyond-ui",
-    "title": "Jetpack AppState：把 Compose State 延伸到 ViewModel、服务与仓库",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://juejin.cn/post/7708975511029432371",
-    "title": "MVI 的重点是让非法屏幕状态在类型层面不可表达",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/build-android-xr-devices-tools",
-    "title": "Android XR 核心 Jetpack 库与模拟器已具备稳定生产基线",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/build-it-your-way-a-next-era-of-android-development",
-    "title": "Android 的 Agent 接入正在从 IDE 选择扩展到应用服务连接",
-    "date": "2026-11-23"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/compose-in-views/",
     "title": "在 RecyclerView 中嵌 ComposeView，关键是选对销毁边界",
     "date": "2026-11-24"
@@ -763,5 +738,35 @@
     "url": "https://medium.com/kotlin-academy/the-four-building-blocks-of-every-good-compose-transition-and-a-coroutinescope-debate-023bc7130483#coroutinescope",
     "title": "协程并发等待可用 coroutineScope 收敛子任务生命周期",
     "date": "2026-12-23"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "AndroidX SavedState 可直接序列化 KMP 模型",
+    "url": "https://marcellogalhardo.dev/posts/savedstate-serialization/"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "GitLive Firebase Kotlin SDK 3.0.0 完成跨端 Firebase 迁移层",
+    "url": "https://github.com/GitLiveApp/firebase-kotlin-sdk/releases"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "ViewModel 可直接替换 viewModelScope 以简化协程测试",
+    "url": "https://marcellogalhardo.dev/posts/overriding-viewmodel-scope/"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "ViewModel 的 addCloseable 可替代通用 BaseViewModel",
+    "url": "https://marcellogalhardo.dev/posts/extending-viewmodels/"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "ApkSim 尝试在桌面 ART 上跑真实 Compose 集成测试",
+    "url": "https://marcellogalhardo.dev/posts/testing-with-apksim/"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "动态调用 Composable 需使用 Compose Runtime 的反射入口",
+    "url": "https://marcellogalhardo.dev/posts/calling-composables-with-reflection/"
   }
 ]
