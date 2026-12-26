@@ -1,55 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/compose-in-views/",
-    "title": "在 RecyclerView 中嵌 ComposeView，关键是选对销毁边界",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/android-dev-summit-26-developer-tools-performance",
-    "title": "Android 开发工具开始把性能诊断延伸到 Agent 与命令行工作流",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/smileid-camerax-android-identity-verification",
-    "title": "CameraX 大规模适配经验：用 ResolutionSelector 与 ImageAnalysis 控制清晰度和内存",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/beyond-the-app-google-play-buyer-reach",
-    "title": "Google Play 正在扩展应用外商品触点，需补齐账号关联与权益校验",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://developer.android.com/blog/posts/android-intelligence-system-in-app-agents-ads",
-    "title": "构建智能 Android 应用时，应按本地敏感能力与跨端触达选择 MCP 形态",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/views-in-compose/",
-    "title": "AndroidView 的 factory / update 职责边界",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3",
-    "title": "Compose Material 3 1.5.0 稳定发布",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/mediarouter",
-    "title": "MediaRouter 1.9.0 稳定版提升路由与投放控制",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/releases/wear-compose",
-    "title": "Wear Compose 1.7.2 修复单手势重复提示",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://developer.android.com/jetpack/androidx/compose-roadmap",
-    "title": "Jetpack Compose 路线图更新：聚焦 Material 3 与自适应导航",
-    "date": "2026-11-25"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/recyclerview-to-lazycolumn/",
     "title": "RecyclerView 迁移到 LazyColumn：保留 identity，不搬运旧结构",
     "date": "2026-11-26"
@@ -768,5 +718,25 @@
     "date": "2026-12-24",
     "title": "动态调用 Composable 需使用 Compose Runtime 的反射入口",
     "url": "https://marcellogalhardo.dev/posts/calling-composables-with-reflection/"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Ktor 3.6.3 修复 HTTP/2、HTTP/3 与 Android 启动回归",
+    "url": "https://github.com/ktorio/ktor/releases/tag/3.6.3"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "KSP 2.3.15 提高增量处理并收紧工具链基线",
+    "url": "https://github.com/google/ksp/releases/tag/2.3.15"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Compose 稳定性指南明确 Strong Skipping 的引用相等语义",
+    "url": "https://developer.android.google.cn/develop/ui/compose/performance/stability?hl=en"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Koin 年度技术回顾建议从 KSP 注解处理迁移到编译器插件",
+    "url": "https://blog.insert-koin.io/koin-2026-wrap-up-the-year-koin-became-compile-safe-adc6dd5c8900"
   }
 ]
