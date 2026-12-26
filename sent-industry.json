@@ -1,95 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "title": "英国 CMA 要求 WhatsApp 在调查期间允许第三方 AI 智能体接入",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://github.com/openai/codex/releases",
-    "title": "⚠️ Codex CLI 0.178.0 将新会话默认模型切至 GPT-6.3 Astra",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
-    "title": "⚠️ Claude Desktop 的 SSH 会话正式可用",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
-    "title": "⚠️ Claude Code 开放 MCP 事件订阅 Beta",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.spa.gov.sa/en/N2755385",
-    "title": "区域动态：沙特内阁审议 G20 经济与投资合作",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
-    "title": "⚠️ Claude Platform 的 OpenTelemetry 链路追踪正式可用",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
-    "title": "⚠️ Claude Enterprise 的 MCP 隧道正式可用",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-    "title": "Claude 为插件开放 Sign in with Claude Beta",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.spa.gov.sa/N2755625",
-    "title": "区域动态：沙特将在 2030 年担任 G20 主席国并主办峰会",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
-    "title": "Claude Sheets 正式可用",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
-    "title": "Claude Whiteboards 正式可用",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://claude.com/changelog?product=claude",
-    "title": "Claude Motion 面向 Team 与 Enterprise 正式可用",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://claude.com/changelog",
-    "title": "⚠️ Claude Enterprise Frontier Safeguards 增加零数据保留 Beta",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://claude.com/changelog",
-    "title": "Claude Enterprise 推出 Smart Reports MCP Beta",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://learn.chatgpt.com/docs/changelog?date=2026-09-04&index=1",
-    "title": "⚠️ Codex CLI 0.179.0 发布",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://developer.android.com/about/versions/17/qpr3/release-notes",
-    "title": "Android 17 QPR 3 Beta 6 发布",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://aws.amazon.com/security/security-bulletins/2026-226-aws/",
-    "title": "AWS 披露 CDK Lambda 打包命令注入漏洞",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://www.spa.gov.sa/en/N2756647",
-    "title": "区域动态：沙特拦截射向东部地区的两枚弹道导弹",
-    "date": "2026-12-18"
-  },
-  {
     "url": "https://claude.com/changelog/files-now-work-with-connectors",
     "title": "Claude 连接器文件传输正式可用",
     "date": "2026-12-19"
@@ -188,5 +98,10 @@
     "url": "https://www.spa.gov.sa/en/N2763008",
     "title": "沙特举办阿拉伯数字政府负责人会议",
     "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2765002",
+    "title": "沙特谴责自伊拉克境内发起、针对科威特的无人机袭击",
+    "date": "2026-12-26"
   }
 ]
