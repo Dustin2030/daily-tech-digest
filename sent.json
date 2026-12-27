@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/recyclerview-to-lazycolumn/",
-    "title": "RecyclerView 迁移到 LazyColumn：保留 identity，不搬运旧结构",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/scroll-phases-and-nested-scroll/",
-    "title": "嵌套滚动的关键在四个消费阶段",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://developer.android.com/kotlin/multiplatform/plugin",
-    "title": "Android-KMP Library 插件的迁移边界",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://blog.jetbrains.com/kotlin/2026/10/discontinuing-swift-language-ide-support-in-the-kotlin-multiplatform-plugin/",
-    "title": "KMP 插件将停止 Swift 文件 IDE 支持",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://developer.android.com/kotlin/multiplatform/",
-    "title": "KMP 工具链：用模块向导与预检降低首次接入成本",
-    "date": "2026-11-26"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/navigation-migration/",
     "title": "增量迁移导航：两个系统必须共享同一回退栈",
     "date": "2026-11-27"
@@ -738,5 +713,20 @@
     "date": "2026-12-26",
     "title": "Koin 年度技术回顾建议从 KSP 注解处理迁移到编译器插件",
     "url": "https://blog.insert-koin.io/koin-2026-wrap-up-the-year-koin-became-compile-safe-adc6dd5c8900"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "含原生库的 Android 应用应完成 16 KB 页面大小自检",
+    "url": "https://developer.android.google.cn/guide/practices/page-sizes?hl=en"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Mika v0.1.73 修复 Android 13+ 全角输入误判",
+    "url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.73"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "BitChord v1.12 把离线缓冲与大屏播放纳入同一发布",
+    "url": "https://github.com/TeamBitChord/BitChord/releases/tag/v1.12"
   }
 ]
