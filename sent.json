@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://blogs.mobilebytesensei.com/blog/navigation-migration/",
-    "title": "增量迁移导航：两个系统必须共享同一回退栈",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/multi-touch/",
-    "title": "多指变换要以手势质心为缩放锚点",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/tap-and-press/",
-    "title": "可点击组件不应退化为纯手势探测",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://blogs.mobilebytesensei.com/blog/drag-swipe-fling/",
-    "title": "Swipe-to-dismiss 应建模为带锚点的状态机",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://kotlinlang.org/docs/multiplatform/faq.html",
-    "title": "既有 Compose 应用迁到 KMP 应拆分 UI 与业务逻辑",
-    "date": "2026-11-27"
-  },
-  {
     "url": "https://blogs.mobilebytesensei.com/blog/previews/",
     "title": "Preview 依赖 ViewModel，往往是组件边界设计信号",
     "date": "2026-11-28"
@@ -728,5 +703,15 @@
     "date": "2026-12-27",
     "title": "BitChord v1.12 把离线缓冲与大屏播放纳入同一发布",
     "url": "https://github.com/TeamBitChord/BitChord/releases/tag/v1.12"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Compose 性能对比指南强调：必须用 release 构建和 Baseline Profile 测量",
+    "url": "https://developer.android.google.cn/develop/ui/compose/migrate/compare-metrics?hl=en"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Compose Multiplatform 五周年案例重申共享 UI 不等于放弃原生能力",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/"
   }
 ]
