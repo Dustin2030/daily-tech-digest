@@ -1,60 +1,5 @@
 [
   {
-    "url": "https://claude.com/changelog/files-now-work-with-connectors",
-    "title": "Claude 连接器文件传输正式可用",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.mlex.com/mlex/articles/2569316/slack-tells-uk-court-that-microsoft-s-teams-bundle-amplified-pandemic-damage",
-    "title": "Slack 在英国诉讼中反驳 Teams 捆绑抗辩",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
-    "title": "⚠️ Claude Code 自托管 Agent Proxy 开放 Beta",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
-    "title": "⚠️ Claude Messages API 的 MCP 连接器支持工具返回图片",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-    "title": "GitHub Apps 支持 Actions 工作负载身份联合预览",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-352-01.json",
-    "title": "⚠️ CISA 披露 LlamaFactory FSDP2 检查点反序列化可导致任意代码执行",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.samr.gov.cn/fldes/tzgg/ftj/art/2026/art_754077fadfbb43b0aa7006174c99ade7.html",
-    "title": "市场监管总局附条件批准美团收购麦芽田",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.spa.gov.sa/en/N2757409",
-    "title": "区域动态：沙特为 HUMAIN AI 数据中心签署电力基础设施合同",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://x.com/trq212/status/2134383291226787907",
-    "title": "⚠️ Codex 上线 Streamer Mode",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
-    "title": "Qwen Code v0.30.8 发布企业级 Managed Agent 能力",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-    "title": "Google 开源 SpannerCG，面向编码智能体提供代码图谱 MCP 工具",
-    "date": "2026-12-20"
-  },
-  {
     "url": "https://www.spa.gov.sa/en/N2761117",
     "title": "沙特司法部推出法律检索与文书审阅 AI 工具",
     "date": "2026-12-21"
@@ -103,5 +48,15 @@
     "url": "https://www.spa.gov.sa/en/N2765002",
     "title": "沙特谴责自伊拉克境内发起、针对科威特的无人机袭击",
     "date": "2026-12-26"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "title": "OpenAI 发布 GPT-6.3 Astra，并在 Codex 引入持久模式",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.spa.gov.sa/en/N2766104",
+    "title": "沙特启动首个 AI 解决方案驻场工程师计划",
+    "date": "2026-12-28"
   }
 ]
